@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 19,
+  "batch": 20,
   "assets": [
     {
       "question_id": "Q93",
@@ -2489,6 +2489,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine umwickelte Kartonpalette steht frei im Laderaum."
+    },
+    {
+      "question_id": "Q465",
+      "path": "visuals/assets/q465.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "e301d867d7cf3e6b7a1d8569ca5645f1e5613dcbb41dcb321d645576e0826c0c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 119680,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "51458cd2112aa25457534bc6fb3a4fe6734fe3d58e91c9c5efe866541c701872",
+      "question_content_sha256_owner_snapshot": "51458cd2112aa25457534bc6fb3a4fe6734fe3d58e91c9c5efe866541c701872",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both identical bank rows: battery has clearance to tray edge and empty visible fixing point, both terminals intact; actual movement and condition supplied by stem, no repair shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Batterie sitzt mit sichtbarem seitlichem Spiel in ihrer Aufnahme."
+    },
+    {
+      "question_id": "Q480",
+      "path": "visuals/assets/q480.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "182c6476c913c77e4d30f19f0978f731d4c01c0fe387db866a964cbf561561c5",
+      "source_package_asset_sha256": null,
+      "size_bytes": 132612,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "83e1fb9503beabb57034ef5afd7887276db95e167f67781e7ff7fae7db70278b",
+      "question_content_sha256_owner_snapshot": "83e1fb9503beabb57034ef5afd7887276db95e167f67781e7ff7fae7db70278b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank rows: two visibly separate overlapping floor mats; loose top edge near pedals, no intervention. Anchor function not inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Fussmatten liegen im Fahrerfussraum übereinander."
+    },
+    {
+      "question_id": "Q482",
+      "path": "visuals/assets/q482.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "ab596d44f2855178ca2f591b58b1decf83b623b356b327035f0d73d2c7a7350c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 80770,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "19a9547a61069bc2f4c6df86768c209b238f5ed852ad145aae0d57f26f140198",
+      "question_content_sha256_owner_snapshot": "19a9547a61069bc2f4c6df86768c209b238f5ed852ad145aae0d57f26f140198",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: cracked filler cap and yellowish droplets below recess. Liquid type and driving event supplied by stem, no repair shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Unter einem rissigen Tankverschluss sind Tropfen sichtbar."
+    },
+    {
+      "question_id": "Q486",
+      "path": "visuals/assets/q486.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "360ea85e787e42a88f7a62a405e4cbf596f43d8765f13690b490ce8c71ac38ce",
+      "source_package_asset_sha256": null,
+      "size_bytes": 134994,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "49c6d847a32733c697f98dea5f7d057221d068e32b7c4865ac01a9407abaf283",
+      "question_content_sha256_owner_snapshot": "49c6d847a32733c697f98dea5f7d057221d068e32b7c4865ac01a9407abaf283",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: exposed projecting bracket with sharp angular edges beside passenger seat, no obstruction in aisle or solution shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Neben einem Fahrgastsitz ragt eine Metallhalterung hervor."
+    },
+    {
+      "question_id": "Q509",
+      "path": "visuals/assets/q509.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "180212df177faab7a7ef256355f826b1cd842878eac1cdc8bb9d02707ba6332d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 120568,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "e362e1d0f210d3bb5ab579ada13129190afcd7c51b99959646cf33f075d8850e",
+      "question_content_sha256_owner_snapshot": "e362e1d0f210d3bb5ab579ada13129190afcd7c51b99959646cf33f075d8850e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: raised passenger seat with backrest, both feet unsupported above visible floor, no footrest. No regulatory certification or attachment rating asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Die Füsse einer sitzenden Person reichen nicht bis zum Boden."
     }
   ]
 }
