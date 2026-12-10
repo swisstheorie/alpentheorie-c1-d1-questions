@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 1,
+  "batch": 2,
   "assets": [
     {
       "question_id": "Q93",
@@ -130,6 +130,134 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Unter der Stossstange befinden sich links ein rundes Teil mit Klappdeckel und rechts ein Kugelkopf mit einem senkrechten Bolzen darunter."
+    },
+    {
+      "question_id": "Q15",
+      "path": "visuals/assets/q015.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "e31f467de2a68fc58b609a25b922acc8add9a5314c2f53dca3372fcb810dcbee",
+      "source_package_asset_sha256": null,
+      "size_bytes": 112960,
+      "width": 1200,
+      "height": 800,
+      "source_url": null,
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no independent copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "modification_notice": "AI-generated scene; resized and WebP encoded without adding markers.",
+      "question_content_sha256_pinned": "fa3e920120ad465f02af437d6601ab3ea448763ec6f82e6919a093a40c413f04",
+      "question_content_sha256_owner_snapshot": "fa3e920120ad465f02af437d6601ab3ea448763ec6f82e6919a093a40c413f04",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Passenger-right rear-facing mirror glass frosted, windscreen clear; no remediation shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Der rechte Aussenspiegel ist vereist; die Sicht durch die Windschutzscheibe ist frei.",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO"
+    },
+    {
+      "question_id": "Q297",
+      "path": "visuals/assets/q297.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "159d8ef8455fab3652e8f401b765a802921aba560b748400c744a69e24a24a84",
+      "source_package_asset_sha256": "159d8ef8455fab3652e8f401b765a802921aba560b748400c744a69e24a24a84",
+      "size_bytes": 104088,
+      "width": 1200,
+      "height": 792,
+      "source_url": "https://commons.wikimedia.org/wiki/File:3PSMF.jpg",
+      "author": "MatthewGhera (via Wikimedia Commons)",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "modification_notice": "Originalfoto unbeschnitten auf 1200 Pixel Breite verkleinert und in WebP umgewandelt.",
+      "question_content_sha256_pinned": "923109ad6b7e60987f9f4998ee3ad208bc262f28fc7ce03149b66892ebf15e0f",
+      "question_content_sha256_owner_snapshot": "923109ad6b7e60987f9f4998ee3ad208bc262f28fc7ce03149b66892ebf15e0f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Real 3PMSF symbol separate from M+S. No claim about the tyre speed rating.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Reifenflanke mit M+S und einem Bergpiktogramm mit drei Gipfeln und einer Schneeflocke."
+    },
+    {
+      "question_id": "Q381",
+      "path": "visuals/assets/q381.webp",
+      "placement": "REQUIRED_QUESTION_IMAGE",
+      "sha256": "28c9909f3910f29f0bd9c1667636b20da3e34d05d8483f2fa78f3f6e32b8d294",
+      "source_package_asset_sha256": "28c9909f3910f29f0bd9c1667636b20da3e34d05d8483f2fa78f3f6e32b8d294",
+      "size_bytes": 106506,
+      "width": 800,
+      "height": 600,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2023-05-10_Toter_Winkel_05.jpg",
+      "author": "Bärbel Miemietz, 2023-05-10 Toter Winkel 05",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification_notice": "AI-assisted text/plate removal and 4:3 crop, then WebP; disclosed as an adapted photograph.",
+      "question_content_sha256_pinned": "ec20134c315b21d2b89fc216c496b9cef0970d116f80283789302a4493192f22",
+      "question_content_sha256_owner_snapshot": "ec20134c315b21d2b89fc216c496b9cef0970d116f80283789302a4493192f22",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Cleaned derivative retains left tall mirror and right close-angle view; text/plates not visible. Generic mirror example, not Swiss homologation.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Blick aus einer Kabine auf zwei Spiegel: links ein Fahrzeug und ein Velo, rechts ein rot-gelber Türbereich und ein Streifen Asphalt.",
+      "source_package_sha256": "6125bae63e33b2d3b4967e3af9572aab80f1b451c9e0f2058d46547705e07d04"
+    },
+    {
+      "question_id": "Q387",
+      "path": "visuals/assets/q387.webp",
+      "placement": "REQUIRED_QUESTION_IMAGE",
+      "sha256": "c52188346383bbfe5250e57c34d8d7b31d3237033193607294c13ad4029d6680",
+      "source_package_asset_sha256": "c52188346383bbfe5250e57c34d8d7b31d3237033193607294c13ad4029d6680",
+      "size_bytes": 123578,
+      "width": 800,
+      "height": 600,
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019-09-09-Ladungssicherung.jpg",
+      "author": "Fabian Horst (FabianHorst), 2019-09-09-Ladungssicherung",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification_notice": "AI-assisted crop and removal of incidental text, saved to WebP; not an unaltered source photo.",
+      "question_content_sha256_pinned": "f3cc968eb3529c572e830b7f1eab4ac0b1451df9f478729bff98a81bf8bf37cc",
+      "question_content_sha256_owner_snapshot": "f3cc968eb3529c572e830b7f1eab4ac0b1451df9f478729bff98a81bf8bf37cc",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Strap over the edge, top route, and visible anchor match scope. No endorsement of entire cargo securing.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Mulde steht auf einer Anhängerplattform. Ein blauer Gurt führt vom Rand der Plattform über die obere Muldenkante.",
+      "source_package_sha256": "6125bae63e33b2d3b4967e3af9572aab80f1b451c9e0f2058d46547705e07d04"
+    },
+    {
+      "question_id": "Q487",
+      "path": "visuals/assets/q487.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "bd87f53702d7cc889698744c0cdb9e754522f0623490dbf64aca36d9f4d17dd1",
+      "source_package_asset_sha256": "7de0dec3c19312e35ac97532cdb1c4ffed8b3048c6d74aadca599be656517048",
+      "size_bytes": 158950,
+      "width": 1200,
+      "height": 900,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Air_disc_brake.jpg",
+      "author": "Panoha",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modification_notice": "Additional uncropped WebP recompression.",
+      "question_content_sha256_pinned": "868ff79cff4d2cc284bb70d8bc49cb074b8779a26e481774a98bec20fb187c80",
+      "question_content_sha256_owner_snapshot": "868ff79cff4d2cc284bb70d8bc49cb074b8779a26e481774a98bec20fb187c80",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Rotor and adjacent caliper visible. No proof of exact model or pad motion. Not shown before answering.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine glänzende runde Metallscheibe liegt hinter einer dunklen Nabe mit hervorstehenden Gewindebolzen. Rechts greift ein graues Bauteil über den Scheibenrand."
     }
   ]
 }
