@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 10,
+  "batch": 11,
   "assets": [
     {
       "question_id": "Q93",
@@ -1319,6 +1319,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Kantenschutz zwischen der Kante einer Metallkiste und einem Zurrgurt."
+    },
+    {
+      "question_id": "Q125",
+      "path": "visuals/assets/q125.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "e0d6d55d704236053c1a7b36812f73a4a5f74fede6315f0b229204bcb65d56c3",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141552,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ef23e16dc04f9953153dc46bc83cf3bbef080ada09da4c9a172acff133fdd1a2",
+      "question_content_sha256_owner_snapshot": "ef23e16dc04f9953153dc46bc83cf3bbef080ada09da4c9a172acff133fdd1a2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: passengers seated, narrow daylight gap between right passenger door and jamb. No remedy shown. The dashboard warning and prior closing command are supplied by the stem, not shown in the photograph.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Fahrgäste sitzen im Kleinbus; an der Tür ist ein schmaler Spalt sichtbar."
+    },
+    {
+      "question_id": "Q151",
+      "path": "visuals/assets/q151.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "49a34e7921e92f63ff896ec85f6f2d699965e124de9fc8e4614e4cca9fb12547",
+      "source_package_asset_sha256": null,
+      "size_bytes": 148738,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "4016b1d2b6a3f7b4178ce8bc13546df110fd144024a1dff88fe279343372c8ae",
+      "question_content_sha256_owner_snapshot": "4016b1d2b6a3f7b4178ce8bc13546df110fd144024a1dff88fe279343372c8ae",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank versions: tire visibly flat on soft, muddy level verge off paved carriageway. No jack, remedy or whole-scene claim about traffic clearance. Only source citation differs.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein platter Reifen steht auf weichem, nassem Boden neben der Fahrbahn."
+    },
+    {
+      "question_id": "Q155",
+      "path": "visuals/assets/q155.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "9ce42e8af25cf5a65221653b17ae446248cbc8c5976b0c66fbade2445fcf1b43",
+      "source_package_asset_sha256": null,
+      "size_bytes": 124628,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "7f94a9581fbbe302589ea70dc6cd0e5a8b2e8479d8820cb91c9b4eb561ea5cce",
+      "question_content_sha256_owner_snapshot": "7f94a9581fbbe302589ea70dc6cd0e5a8b2e8479d8820cb91c9b4eb561ea5cce",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank versions: plausible wheel stud and flanged nut threads, no visible lubricant, numbers, operation or torque. Dry-looking illustrative parts only; follow the actual manufacturer's instructions. After answer only; source citation differs, stem and learning goal do not.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Gewinde eines Radbolzens und einer Radmutter auf einer Werkbank."
+    },
+    {
+      "question_id": "Q162",
+      "path": "visuals/assets/q162.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "6b78a83e3d7049e5c478821223b83f35960fd701d0e283f06a4dda7f6dacfcbd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 98766,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ae9c186a0f0356f9049d8ef703ebfa2214e4bd8c89e50c7370200c061fae332b",
+      "question_content_sha256_owner_snapshot": "ae9c186a0f0356f9049d8ef703ebfa2214e4bd8c89e50c7370200c061fae332b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: unsecured bag extends beyond the shallow overhead luggage rack edge. No remedy, securement system or load rating shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Reisetasche ragt über die Kante der Gepäckablage im Kleinbus."
+    },
+    {
+      "question_id": "Q172",
+      "path": "visuals/assets/q172.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "b1cc6529861432a289e9e660fedac71147cd8c6758bf59562e048f845c149f5f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 103240,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "e8d29bb6be0e22f6b69a97d6899f12c238e67657c453a92ea1b7c0cc54072193",
+      "question_content_sha256_owner_snapshot": "e8d29bb6be0e22f6b69a97d6899f12c238e67657c453a92ea1b7c0cc54072193",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: dark mats visibly separate both photographed skids from the floor; no friction coefficient, full load securing or unshown surfaces certified. Explicitly depicts the explanation, so only after answer.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Antirutschmatten zwischen den sichtbaren Palettenkufen und dem Ladeboden."
     }
   ]
 }
