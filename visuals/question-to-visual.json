@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 11,
+  "batch": 12,
   "assets": [
     {
       "question_id": "Q93",
@@ -1449,6 +1449,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Antirutschmatten zwischen den sichtbaren Palettenkufen und dem Ladeboden."
+    },
+    {
+      "question_id": "Q163",
+      "path": "visuals/assets/q163.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "e8d1704c8d5e096d72556af2f31f2ce3280a9256732352a33d1323062ce99299",
+      "source_package_asset_sha256": null,
+      "size_bytes": 127318,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "b4ad2d7725f014bb20b7cb423d5d7a17e5ff36f2c55e677a873bca4b719187d8",
+      "question_content_sha256_owner_snapshot": "b4ad2d7725f014bb20b7cb423d5d7a17e5ff36f2c55e677a873bca4b719187d8",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independently reviewed revised exact WebP and both banks: steel skip obstructs driver's right lane, oncoming car already close in its own lane. No maneuver or answer shown. Instrument cluster now dark and all invented numerals removed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Container steht auf der eigenen Fahrbahnhälfte; auf der Gegenspur kommt ein Auto entgegen."
+    },
+    {
+      "question_id": "Q176",
+      "path": "visuals/assets/q176.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "1c35e62c010b7d601238442cf3008c9c4552eb55b367aeb4217f6bd2f76d205f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 123174,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "b091c9f09690a0e11d38bac4981351861d5ee2d833ed862a1abcd3e866f65d85",
+      "question_content_sha256_owner_snapshot": "c80cb198ccd518c3686dab448d5578c27507631b9efee59223bf59a8d79f442b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both question versions: two hardware seat geometries beside an unbranded wheel; no fastener installed or prescribed by appearance. Shows examples only, not compatibility, pitch or wheel approval. Pinned stem mentions nearby jack; visual support restricted to shared concept after answering.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Sätze mit unterschiedlich geformten Radmuttern neben einem Rad."
+    },
+    {
+      "question_id": "Q185",
+      "path": "visuals/assets/q185.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "4c22995fb92d58dff825045283c581d792a1eac34f71b851cf4e9ad9f245043b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 84928,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "1bd14ddf0719c54f1fefc01d47cfc6642ac9c232081251308b386696a1e0ee9d",
+      "question_content_sha256_owner_snapshot": "1bd14ddf0719c54f1fefc01d47cfc6642ac9c232081251308b386696a1e0ee9d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: opaque partition and closed door from passenger cabin, no communication device or reply route shown. Not evidence of the unseen driver area or statutory vehicle approval.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Geschlossene Trennwand am vorderen Ende des Fahrgastraums."
+    },
+    {
+      "question_id": "Q201",
+      "path": "visuals/assets/q201.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "1c5717644f5c2f23a9ce7233206e34952e4dcaa0bd6c606bac88871efb7246b2",
+      "source_package_asset_sha256": null,
+      "size_bytes": 147338,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "1e54ecfe58c7ebafe2e965f1a62a81506e441ce734d02973d56d9b5050d15a15",
+      "question_content_sha256_owner_snapshot": "1e54ecfe58c7ebafe2e965f1a62a81506e441ce734d02973d56d9b5050d15a15",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: unladen scissor jack on flat concrete; the right edge of its warped base clearly lifts away from the floor. No lifting or loading action, label, rating or advice shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein unbelasteter Wagenheber mit sichtbar verbogener Grundplatte."
+    },
+    {
+      "question_id": "Q207",
+      "path": "visuals/assets/q207.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "8068578e562bffc0ee23f842818e0bea6685568197ab98f078c22e48e55c94d6",
+      "source_package_asset_sha256": null,
+      "size_bytes": 137048,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "1938cbaafbbb48d923907dd4fa28d58c1f5dde380bd77d6dbd3a288e202aa468",
+      "question_content_sha256_owner_snapshot": "5d9a52f817844563b292ff771caf7097d71d8e93580708129c1036d44123e112",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank versions: visibly compact two-axle vehicle, gravel below boards, drip from rear seam to paving. No remedy, departure, ice or actual weight/class proof. Updated distractor and topic label do not alter visual fit.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Wasser tropft aus der Heckklappe einer mit Kies beladenen Kippmulde."
     }
   ]
 }
