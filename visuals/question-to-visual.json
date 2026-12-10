@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 23,
+  "batch": 24,
   "assets": [
     {
       "question_id": "Q93",
@@ -3009,6 +3009,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein Reifendruckmessgerät ist am Ventil eines Nutzfahrzeugrads angesetzt."
+    },
+    {
+      "question_id": "Q114",
+      "path": "visuals/assets/q114.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "fd9edfed9281dd84fa6686cc3fc908f04490f267985b55fce17e84f7ec9d5d3e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 130478,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6d0c909eb4afe37da94b7b535473e699ca619aabb241a98c75b33371077be53a",
+      "question_content_sha256_owner_snapshot": "6d0c909eb4afe37da94b7b535473e699ca619aabb241a98c75b33371077be53a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: plausible empty accessible minibus bay, two floor rails, without wheelchair, restraint or certification implication.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Freie Fläche mit zwei Bodenschienen im Innenraum eines Kleinbusses."
+    },
+    {
+      "question_id": "Q135",
+      "path": "visuals/assets/q135.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "0666a4cdc5bb2d020203090e541c12826750f7146ac415374f85d96cf8ba3068",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133168,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "48b84bf50cd042f07ba68f3932af9bf009905699947dbb9ceae136e774a4a0bb",
+      "question_content_sha256_owner_snapshot": "48b84bf50cd042f07ba68f3932af9bf009905699947dbb9ceae136e774a4a0bb",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: chassis-mounted lift arms support lowered flat empty platform. No warning, diagnostic or active vehicle movement shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein abgestellter Kastenlastwagen mit leerer, abgesenkter Ladebordwand."
+    },
+    {
+      "question_id": "Q152",
+      "path": "visuals/assets/q152.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "9c0d254de5cf0630ad26574a261b9c36a63300fccf0d515c2d2205e3402ca294",
+      "source_package_asset_sha256": null,
+      "size_bytes": 123922,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6a6d243026be9d7c460c75a4cbf5f60660ba3171f3f555ad045448f9f59b08c0",
+      "question_content_sha256_owner_snapshot": "6a6d243026be9d7c460c75a4cbf5f60660ba3171f3f555ad045448f9f59b08c0",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: adjacent same-axle tyre sidewalls visibly touch low down, distinct casings; no pressure, manufacturer approval or remedy inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Doppelreifen einer Achse; die einander zugewandten Flanken liegen unten aneinander."
+    },
+    {
+      "question_id": "Q161",
+      "path": "visuals/assets/q161.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "21f8883a9f0bd79b98b894e967481568dbb61e6796642af771d120c07ecac3b5",
+      "source_package_asset_sha256": null,
+      "size_bytes": 108694,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6fb39f5e17fedb91e73a5ed1a76c7361254b7336efd1a7da903fa4b6613dc506",
+      "question_content_sha256_owner_snapshot": "6fb39f5e17fedb91e73a5ed1a76c7361254b7336efd1a7da903fa4b6613dc506",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: separately placed four-foot folding chair demonstrably obstructs aisle; illustrative unsafe setup feedback only. Empty rows are not an occupancy claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein aufgeklappter Klappstuhl steht mitten im Gang eines Kleinbusses."
+    },
+    {
+      "question_id": "Q179",
+      "path": "visuals/assets/q179.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "b8fcfa6d740309c17534bd3a3c590258bf2a08dac734751a5f70e8b89eb29cbf",
+      "source_package_asset_sha256": null,
+      "size_bytes": 115972,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "9c8034011045c8a79cda5997e609a9cb8bdde10a04ab55cbad2db52db13ed82f",
+      "question_content_sha256_owner_snapshot": "9c8034011045c8a79cda5997e609a9cb8bdde10a04ab55cbad2db52db13ed82f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: plausible washer jet adjacent to parked wiper, frost visible on glass. No spray, tank, frozen fluid, diagnosis or remedy shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Waschdüse am unteren Rand einer mit Reif bedeckten Frontscheibe."
     }
   ]
 }
