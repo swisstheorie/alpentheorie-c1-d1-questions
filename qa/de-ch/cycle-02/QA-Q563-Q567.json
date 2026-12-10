@@ -1,0 +1,35 @@
+{
+  "cycle": 2,
+  "scope": "de-CH C1/D1; reine Fragenprüfung",
+  "independent_review_evidence_sha256": "2cf596813eab2555311c2b67d6f1edd85bf975ebf391d3d318542e3315250e54",
+  "reviewed_rows": [
+    {
+      "id": "Q563",
+      "reviewed_text_sha256": "8dbd944be4c51fa6c68ebc42928a839c64b19328c7776eb32fb3f7b02a937df9",
+      "status": "FINAL_PASS"
+    },
+    {
+      "id": "Q564",
+      "reviewed_text_sha256": "8bac0395310094f8818807a54b8835965c53836a0294dda47a731570919b3910",
+      "status": "FINAL_PASS"
+    },
+    {
+      "id": "Q565",
+      "reviewed_text_sha256": "0b01c4280e27ef8ae0abafdc1f31abad003700ac4091250dd95c4e80094c1fea",
+      "status": "FINAL_PASS"
+    },
+    {
+      "id": "Q566",
+      "reviewed_text_sha256": "d0b867f66c5fac6cfb58d914d7199a1233e9e2b980e2e31f86f018cbd9832930",
+      "status": "FINAL_PASS"
+    },
+    {
+      "id": "Q567",
+      "reviewed_text_sha256": "bf793e6edf3171ffa18f4729639d70c8e8af4720493260355184d6c23e82c8c7",
+      "status": "FINAL_PASS"
+    }
+  ],
+  "local_verified_cycle_count": 560,
+  "target": 600,
+  "note": "Prüfsummen belegen die unabhängig geprüfte Fassung; der öffentliche Ausgangsentwurf wird dadurch weder ersetzt noch freigegeben."
+}
