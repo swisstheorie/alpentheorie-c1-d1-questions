@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 20,
+  "batch": 21,
   "assets": [
     {
       "question_id": "Q93",
@@ -2619,6 +2619,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Die Füsse einer sitzenden Person reichen nicht bis zum Boden."
+    },
+    {
+      "question_id": "Q493",
+      "path": "visuals/assets/q493.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "a78c3b6438a37732258cde06be223c29271e610b06e6ffbe2562805acc878db2",
+      "source_package_asset_sha256": null,
+      "size_bytes": 116334,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ecf06d6ccf21f63c8711c50a37cfd304b584288c31bd1b4d2cbcb64243085ea0",
+      "question_content_sha256_owner_snapshot": "ecf06d6ccf21f63c8711c50a37cfd304b584288c31bd1b4d2cbcb64243085ea0",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: both wing mirrors show corresponding vehicle flanks and no helper in this crop. Stem supplies loss of visual contact and reversing event; no blind-zone dimensions inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "In beiden Aussenspiegeln ist keine einweisende Person sichtbar."
+    },
+    {
+      "question_id": "Q532",
+      "path": "visuals/assets/q532.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "5a638a4062d2b6db33201b94ea54ddb3d35c0990ca301343150f789d2c82161a",
+      "source_package_asset_sha256": null,
+      "size_bytes": 139672,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5485fadadb6bc4593518e383885d48719641c324bb01355efb17ea735721e9ad",
+      "question_content_sha256_owner_snapshot": "5485fadadb6bc4593518e383885d48719641c324bb01355efb17ea735721e9ad",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: jagged missing section exposes upper tread and shoulder. No hidden damage, legal approval or dimensions inferred, no repair shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein fehlendes Stück der Radabdeckung legt einen Teil des Vorderreifens frei."
+    },
+    {
+      "question_id": "Q547",
+      "path": "visuals/assets/q547.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "cc5fd3961f78b9877a3b9443aa442edff321ada3b0eac33687c9cd059b813e2f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 148682,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "fb6034300bf496d2030b63ac3edf71067d9b944216c5a457a630f17d3968e88f",
+      "question_content_sha256_owner_snapshot": "fb6034300bf496d2030b63ac3edf71067d9b944216c5a457a630f17d3968e88f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both identical bank rows: distinct stone visibly wedged between facing shoulders of adjacent dual tyres; no pressure or damage inferred and no removal method shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwischen zwei Zwillingsreifen steckt ein Stein."
+    },
+    {
+      "question_id": "Q553",
+      "path": "visuals/assets/q553.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "ef537caeca85ec4a8fefd6d3af63351c282a18d076f807aeb5331f0b2b008e0d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 134394,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5b5cfae351ee55ebba0ad9194cea7d536e6880801431528abc8eafb18db8b5f4",
+      "question_content_sha256_owner_snapshot": "5b5cfae351ee55ebba0ad9194cea7d536e6880801431528abc8eafb18db8b5f4",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank rows: fork tines visibly support crate above deck, strap partly in its landing footprint. No action or equipment rating asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Unter einer angehobenen Kiste liegt ein loser Zurrgurt."
+    },
+    {
+      "question_id": "Q554",
+      "path": "visuals/assets/q554.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "0b15ccfba9d5f0008361d65e7354832b5921a470b771494f44c0fe9c5411b522",
+      "source_package_asset_sha256": null,
+      "size_bytes": 124288,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "870a6a57cef15877d1c21a1edee3c17c82961c0c57c08302fd2e2161a7a3e22a",
+      "question_content_sha256_owner_snapshot": "870a6a57cef15877d1c21a1edee3c17c82961c0c57c08302fd2e2161a7a3e22a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank rows: plain loose steel sleeve over ratchet lever, nobody pulling, no force demonstration. Photo not a specific SpanSet model or a compliance claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein loses Rohr steckt über dem Griff einer Zurrgurtratsche."
     }
   ]
 }
