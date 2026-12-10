@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 22,
+  "batch": 23,
   "assets": [
     {
       "question_id": "Q93",
@@ -2879,6 +2879,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "An einer Metallkante ist die Isolierung eines Kabels aufgescheuert."
+    },
+    {
+      "question_id": "Q19",
+      "path": "visuals/assets/q019.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "e50f4b5174a2bbb5e439d4447ba0df2bbc579d5ff648e97bf6b312172c02d808",
+      "source_package_asset_sha256": null,
+      "size_bytes": 145706,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "048ec316398e6e9f5493a1b2ad3df18d6ffd51f0cd730886e98da994f63cb918",
+      "question_content_sha256_owner_snapshot": "048ec316398e6e9f5493a1b2ad3df18d6ffd51f0cd730886e98da994f63cb918",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: near front wheel centered on portable pad; no readout. Illustration of one wheel only, not proof of full-axle weight or official measurement.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Vorderrad eines Lastwagens steht auf einer mobilen Radlastwaage."
+    },
+    {
+      "question_id": "Q38",
+      "path": "visuals/assets/q038.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "de793eb8653eebe1724a496810453aabf1b71ca0b9b2ca470f5d01abd778a585",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126836,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "fd8f0b7ee27fdbe14ebed7f415450ef9487e1c05ba1d7ffb0597a52a87da3164",
+      "question_content_sha256_owner_snapshot": "fd8f0b7ee27fdbe14ebed7f415450ef9487e1c05ba1d7ffb0597a52a87da3164",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: worker handling manual pallet jack at level loading dock; coherent pallet and jack geometry; no tachograph symbol or instruction visible.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Person zieht eine beladene Palette mit einem Handhubwagen aus dem Lastwagen."
+    },
+    {
+      "question_id": "Q40",
+      "path": "visuals/assets/q040.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "d424832fac7ef479dcedc97a9f6bfa3948c6aa194e3c044333971ba1d5c73076",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142064,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "3970a41fa88fd937e0cd71626ad4b60eb8b40a175bd0a48e4ac9267bb0f0bd06",
+      "question_content_sha256_owner_snapshot": "3970a41fa88fd937e0cd71626ad4b60eb8b40a175bd0a48e4ac9267bb0f0bd06",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: plausible empty minibus, belted fixed seats, only part of seating visible. No authorization or exact capacity implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Innenraum eines Kleinbusses mit mehreren Sitzreihen und Mittelgang."
+    },
+    {
+      "question_id": "Q56",
+      "path": "visuals/assets/q056.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "317351925319730c9615c430905b5ce5e3c65d7e875d69a1bbba281175ffdcdd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 101384,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "dd77d95b55d523d8a5ce5e4f275324ae2f0275feeec2e7c4e01540c30ce6d739",
+      "question_content_sha256_owner_snapshot": "dd77d95b55d523d8a5ce5e4f275324ae2f0275feeec2e7c4e01540c30ce6d739",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: both trucks face away on right side of rural road, broken centre line. No measured distance or compliance inferred; after answer only to avoid bias.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Kastenlastwagen fahren auf einer Landstrasse hintereinander."
+    },
+    {
+      "question_id": "Q67",
+      "path": "visuals/assets/q067.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "367ea9021b1d9d7a2eec8e545af8b1f8f5838bd45ca3f18b6110d34c0e08d8a4",
+      "source_package_asset_sha256": null,
+      "size_bytes": 90146,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "bc61aeaacddb1bd4334a105fe8bbf2fd1135636ef2819957f958975a1143db52",
+      "question_content_sha256_owner_snapshot": "bc61aeaacddb1bd4334a105fe8bbf2fd1135636ef2819957f958975a1143db52",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: chuck aligned to valve extension through rim, blank screen; no pressure, temperature or air bleeding implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Reifendruckmessgerät ist am Ventil eines Nutzfahrzeugrads angesetzt."
     }
   ]
 }
