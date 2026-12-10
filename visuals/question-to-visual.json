@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 3,
+  "batch": 4,
   "assets": [
     {
       "question_id": "Q93",
@@ -409,6 +409,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Blick auf eine Nothaltebucht im Gotthard-Strassentunnel."
+    },
+    {
+      "question_id": "Q04",
+      "path": "visuals/assets/q004.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "9e364d7a66ad640966477304ff1f777e838022364db5e6a987339e9b699766d0",
+      "source_package_asset_sha256": "9e364d7a66ad640966477304ff1f777e838022364db5e6a987339e9b699766d0",
+      "size_bytes": 156272,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6e501f67c20f4b3adc391c3796e32fe19cadaa21f6d9bf46d65d2152a4b39513",
+      "question_content_sha256_owner_snapshot": "6e501f67c20f4b3adc391c3796e32fe19cadaa21f6d9bf46d65d2152a4b39513",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Cyclist on correct right side pre-turn. External starting view only; not exact blind zone or driver visibility, no proposed response.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Velo fährt rechts neben einem Lieferlastwagen auf eine Kreuzung zu."
+    },
+    {
+      "question_id": "Q82",
+      "path": "visuals/assets/q082.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "0f535a7c5fa18b1f2fcdc4fe83b8d8b522537c05340feb37e3b30964684730fd",
+      "source_package_asset_sha256": "0f535a7c5fa18b1f2fcdc4fe83b8d8b522537c05340feb37e3b30964684730fd",
+      "size_bytes": 172596,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "47c220ed53436bdee83cba440526aba71ca470ea2301f926d836fd322926381d",
+      "question_content_sha256_owner_snapshot": "47c220ed53436bdee83cba440526aba71ca470ea2301f926d836fd322926381d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Standing water on the right, no evasive manoeuvre shown and no evidence of tyre depth claimed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Auf der rechten Fahrbahnhälfte einer Landstrasse steht Wasser."
+    },
+    {
+      "question_id": "Q110",
+      "path": "visuals/assets/q110.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "968c91676c8276999a9fc6b36ac79cb78842f37eace8745117c3e30323bc6a53",
+      "source_package_asset_sha256": "968c91676c8276999a9fc6b36ac79cb78842f37eace8745117c3e30323bc6a53",
+      "size_bytes": 99760,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "3a9528c239f72b329bc4f0fadf2fd24756be4d3a55ec5f4ebf36c9d81c41d983",
+      "question_content_sha256_owner_snapshot": "3a9528c239f72b329bc4f0fadf2fd24756be4d3a55ec5f4ebf36c9d81c41d983",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "End of barrier and exposed bridge; no wind/speed arrows or proposed response.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Lärmschutzwand endet vor einem offenen Brückenabschnitt."
+    },
+    {
+      "question_id": "Q09",
+      "path": "visuals/assets/q009.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "ca459cc37f459655092d3efc6a7677c5f8fefefb84fa9c9e8845acf785db0dfe",
+      "source_package_asset_sha256": null,
+      "size_bytes": 70954,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated; local tail-light correction to remove orange flare; encoded to WebP.",
+      "question_content_sha256_pinned": "41ca3a06421f055f76504d5573183551fd50c065ecd82d59663a172e7b30e49c",
+      "question_content_sha256_owner_snapshot": "26311a402f5006d198147ef0c54e9f0ac1e1639da131b12528dd6bd69a6e9eaa",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "One diffuse red left position light, matching right segment dark; no other glow or diagnosis, do not infer all other lights from still. Both versions used: only right rear position/tail light failed. Changed wording narrows inspection to visible parts, with no diagnosis depicted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Links am Heck leuchtet ein rotes Positionslicht; rechts leuchtet das entsprechende Licht nicht."
+    },
+    {
+      "question_id": "Q127",
+      "path": "visuals/assets/q127.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "a2371b6e34bc22975fe7d10c5d231664b2cdd1f70d2be18f34c45bb5bb485e5e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 135396,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated scene; blank plate holder replaces inconsistent blue plate stripe. Scene independently rechecked after edit; WebP encoding.",
+      "question_content_sha256_pinned": "ce7d0b291a85f319c6f6f6e191232170acd1ca03beddbf40d0df8d75678fdef2",
+      "question_content_sha256_owner_snapshot": "ce7d0b291a85f319c6f6f6e191232170acd1ca03beddbf40d0df8d75678fdef2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Blank dark plate holder; long truck approaching right turn, pedestrian stays at left rear; no illustrated swept path or response.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Person steht links neben dem Heck eines Lastwagens vor einer Einmündung."
     }
   ]
 }
