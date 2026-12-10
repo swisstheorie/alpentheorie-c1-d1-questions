@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 15,
+  "batch": 16,
   "assets": [
     {
       "question_id": "Q93",
@@ -1969,6 +1969,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Aus dem Fahrerhaus gesehen verdeckt die Motorhaube einen Teil der Haltelinie."
+    },
+    {
+      "question_id": "Q286",
+      "path": "visuals/assets/q286.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "417a7d7ed7764b9b2425dcdfab08b997513b4433ec4172cfcea8052413e96437",
+      "source_package_asset_sha256": null,
+      "size_bytes": 84120,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2b8383308f639970938bfefa2681a01c929089f59fda91b23af18ef22e6a07ce",
+      "question_content_sha256_owner_snapshot": "2b8383308f639970938bfefa2681a01c929089f59fda91b23af18ef22e6a07ce",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Exact WebP independently reviewed with both banks: generic idle wheel balancer with centring cone and spindle, no result or operating instructions shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine stillstehende Radauswuchtmaschine mit eingespanntem Rad."
+    },
+    {
+      "question_id": "Q293",
+      "path": "visuals/assets/q293.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "db1bb824119b32515ba1469d01a49e7890fc4b1e9716a20be3ac713d22600350",
+      "source_package_asset_sha256": null,
+      "size_bytes": 35318,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "96ab764508fdfeaa311f21565832c3ae6df3a15a389ce87ab76a6997130a429b",
+      "question_content_sha256_owner_snapshot": "96ab764508fdfeaa311f21565832c3ae6df3a15a389ce87ab76a6997130a429b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Exact WebP independently reviewed with both banks: passenger light fixtures dark and driver light lit. No diagnosis or repair shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Im Fahrgastraum sind die Leuchten dunkel; vorne ist eine Leuchte an."
+    },
+    {
+      "question_id": "Q317",
+      "path": "visuals/assets/q317.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "a3ed082d6a4a11d93a5b66e74219932488017c6d5ec95e2c92b0278c84b70507",
+      "source_package_asset_sha256": null,
+      "size_bytes": 124914,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "4f5ff7fdec31351d3e4afa2c2a5381b573df827b69b190a6967594a29a960c95",
+      "question_content_sha256_owner_snapshot": "4f5ff7fdec31351d3e4afa2c2a5381b573df827b69b190a6967594a29a960c95",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Both banks identical, independent exact WebP checks: low flat taut lap section over hips, shoulder section to same closed buckle, no twist. Shows the answer, never pre-display.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine angeschnallte Person auf einem Kleinbussitz."
+    },
+    {
+      "question_id": "Q319",
+      "path": "visuals/assets/q319.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "6e6fc93377e3d00be7cd76f4d1679ea0b7dc8fbc344a043b1ea0d0cb1a0800a0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133412,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "d4c70fdf0955157cc67a5463bbab06e4800503343bd91a57f6ac7864d6156381",
+      "question_content_sha256_owner_snapshot": "d4c70fdf0955157cc67a5463bbab06e4800503343bd91a57f6ac7864d6156381",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Both banks identical, independent exact WebP: truck with open loading area at a stationary dock; pallet jack and worker, no tachograph, card or answer shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Lastwagen steht mit offenem Laderaum an einer Laderampe."
+    },
+    {
+      "question_id": "Q327",
+      "path": "visuals/assets/q327.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "cf488433c7ff20c755df971a39a2d4cdc6169a3b2a8c71ce8e2addfa01f67e14",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126232,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "4e2b32882a63329eca04b9f073b6a3c8fe1b1797ebd576f0c7f47c1cd534559d",
+      "question_content_sha256_owner_snapshot": "4e2b32882a63329eca04b9f073b6a3c8fe1b1797ebd576f0c7f47c1cd534559d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Both banks identical, independent exact WebP checks: overlapping detached angular translucent ice plates on box roof, windshield clear. No remedy or class claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Auf dem Dach des Kofferaufbaus liegen lose Eisplatten."
     }
   ]
 }
