@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 9,
+  "batch": 10,
   "assets": [
     {
       "question_id": "Q93",
@@ -1189,6 +1189,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Zwei getrennte, verschlossene Einfüllstutzen an einem Nutzfahrzeug."
+    },
+    {
+      "question_id": "Q102",
+      "path": "visuals/assets/q102.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "40f4495873df64ada16d596e5cbe942e080761b737644a0f3da0d3dfd4c4da23",
+      "source_package_asset_sha256": null,
+      "size_bytes": 113734,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5e146259e48f1810893d02fbffb4d204cff2de92a8105a02a8151ecb389ca7e8",
+      "question_content_sha256_owner_snapshot": "5e146259e48f1810893d02fbffb4d204cff2de92a8105a02a8151ecb389ca7e8",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching bank records: two substantial bags impede the portable fire extinguisher. Bracket and handle visible; no remedy shown, no certification of equipment or legal compliance.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Gepäckstücke versperren den Zugang zum Feuerlöscher im Kleinbus."
+    },
+    {
+      "question_id": "Q105",
+      "path": "visuals/assets/q105.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "c76289fac29c39d5a2711bb0424f63617fe5208bdc092436fee5e851ac412abf",
+      "source_package_asset_sha256": null,
+      "size_bytes": 50824,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "598dc46567fbf9a7fbc04f071333e6d06959f4e3a7c023a222323afc3bb7bc65",
+      "question_content_sha256_owner_snapshot": "598dc46567fbf9a7fbc04f071333e6d06959f4e3a7c023a222323afc3bb7bc65",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: a plausible bare threaded valve stem is fixed to the rim, no cap, tool, instruction or action shown. Not a vehicle-specific valve suitability claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Reifenventil ohne Ventilkappe an einer Stahlfelge."
+    },
+    {
+      "question_id": "Q107",
+      "path": "visuals/assets/q107.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "8c829c70d825f214947ff59d077d93926251f7b9c84b4d00a3db73086359a38f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 137210,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "e998ca5f03c3760873d47cf06dc28e5164d5bb422979fbe7202271919b7cab8e",
+      "question_content_sha256_owner_snapshot": "e998ca5f03c3760873d47cf06dc28e5164d5bb422979fbe7202271919b7cab8e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: dirt/corrosion on flat wheel-mating annulus around centering spigot and studs, distinct from cleaner outer braking track. No tools, grease or remedy shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Verschmutzte Radauflagefläche an einer freiliegenden Radnabe."
+    },
+    {
+      "question_id": "Q133",
+      "path": "visuals/assets/q133.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "35a85baa102efb75756f0f2d7c7a3534693759a28398f6ae9c31cd720388aff3",
+      "source_package_asset_sha256": null,
+      "size_bytes": 124640,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "868c1b72c16e05cf48aaea033bc0ae12d8c648e64f271de0c001cf84fd4fb22a",
+      "question_content_sha256_owner_snapshot": "868c1b72c16e05cf48aaea033bc0ae12d8c648e64f271de0c001cf84fd4fb22a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: visible dark plume from exhaust outlet. A single frame does not establish cause, engine temperature or duration; no remedy shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Dunkler Rauch tritt aus dem Auspuff eines Lastwagens aus."
+    },
+    {
+      "question_id": "Q136",
+      "path": "visuals/assets/q136.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "0ac693d98478bd8d649e9cd7b0b4c01ff10b5271f12f9cdf5c29c59589e1b347",
+      "source_package_asset_sha256": null,
+      "size_bytes": 113938,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "158f4e28ef281a7c3e526ce970754fc67ff36ba891e1d8b8554807357563ec45",
+      "question_content_sha256_owner_snapshot": "158f4e28ef281a7c3e526ce970754fc67ff36ba891e1d8b8554807357563ec45",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: fitted dark protector at the upper box corner physically separates the webbing from the sharp edge. Reveals answer, after response only; no strap rating or whole securing arrangement certified.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Kantenschutz zwischen der Kante einer Metallkiste und einem Zurrgurt."
     }
   ]
 }
