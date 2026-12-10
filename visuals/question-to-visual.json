@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 6,
+  "batch": 7,
   "assets": [
     {
       "question_id": "Q93",
@@ -799,6 +799,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein lose abgelegter Zurrgurt hat am Rand einen sichtbaren Einschnitt."
+    },
+    {
+      "question_id": "Q24",
+      "path": "visuals/assets/q024.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "39736d2a8317d568f5fb306544e649edc43d294a8ac70d0850bf763c5b9133e9",
+      "source_package_asset_sha256": null,
+      "size_bytes": 136448,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "98f90cb8929c959176a5ffc6bd98a79c4324269ee60de3c8f833de565d0c1a50",
+      "question_content_sha256_owner_snapshot": "98f90cb8929c959176a5ffc6bd98a79c4324269ee60de3c8f833de565d0c1a50",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent full-image review: three same-direction vehicle columns, vehicles centred, no gap identified with arrows, action or responders. Both question snapshots match. Does not infer vehicle speed from a still scene. VRV Art. 36(7); ASTRA https://www.astra.admin.ch/de/verhalten-im-stau.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Stockender Verkehr auf drei Fahrstreifen derselben Richtung."
+    },
+    {
+      "question_id": "Q25",
+      "path": "visuals/assets/q025.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "1cd93911d277c59f0074f7a88c58ca91bf6813df885b604b1cb243f09a903ab4",
+      "source_package_asset_sha256": null,
+      "size_bytes": 148020,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "341f2d70783d23d70e7398e816514797d7214e43424e324683ec70425bf9edd9",
+      "question_content_sha256_owner_snapshot": "341f2d70783d23d70e7398e816514797d7214e43424e324683ec70425bf9edd9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent review of compact WebP: two continuous embedded parallel rails, raised half barriers and short apparent gap before queue visually crisp; no vehicle occupies the rails and no action or dimensions are shown. Both source records match; not an equipment standard assertion.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Offener Bahnübergang mit Fahrzeugkolonne unmittelbar dahinter."
+    },
+    {
+      "question_id": "Q30",
+      "path": "visuals/assets/q030.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "a9310e97cf5405202414a34a1289ae2eb4ee908be3c5dd9f1da2377ccc53ac1e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 136390,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "115fa35e4171392288fa981931878ed7d95e2c4abcb99f31a5d93488c64ab94a",
+      "question_content_sha256_owner_snapshot": "115fa35e4171392288fa981931878ed7d95e2c4abcb99f31a5d93488c64ab94a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent full-image review: small no-text exit pictogram on intact glass next to empty two-prong bracket, no hammer or fix pictured. Both question snapshots match. Illustrative, does not establish equipment certification.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Gekennzeichnetes Fenster und leere rote Halterung in einem Kleinbus."
+    },
+    {
+      "question_id": "Q43",
+      "path": "visuals/assets/q043.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "27486d467bb5b310f499141aa952306b6249549e0760c79db57b7a66b763aa8e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141598,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a3a74b79f9b886e7f9e95df3ca01a58a5f2c280a00050dcdc26e3a5dcaec1d9d",
+      "question_content_sha256_owner_snapshot": "a3a74b79f9b886e7f9e95df3ca01a58a5f2c280a00050dcdc26e3a5dcaec1d9d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent actual-byte review: visible Alpine descent, anonymous delivery truck on the right, no gear, speed or braking cues. No exact gradient or drivetrain claimed. Both bank snapshots match.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Lieferwagen auf einer Gefällstrecke im Gebirge."
+    },
+    {
+      "question_id": "Q61",
+      "path": "visuals/assets/q061.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "08c8abfae49104053fd0c333960b2ae466454810131c18055ac8a21c5116b053",
+      "source_package_asset_sha256": null,
+      "size_bytes": 138444,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "0effd9ec791115c6cae340508de5deb26668eba2a3e402d08c99e2c2f5135846",
+      "question_content_sha256_owner_snapshot": "0effd9ec791115c6cae340508de5deb26668eba2a3e402d08c99e2c2f5135846",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent actual-byte review of revised geometry: driveway on the right ahead of cab, approaching car opposite, truck wholly within lane, no manoeuvre demonstrated. Both bank snapshots match.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein langer Lastwagen nähert sich einer Einfahrt rechts. Ein Wagen kommt auf der Gegenfahrbahn entgegen."
     }
   ]
 }
