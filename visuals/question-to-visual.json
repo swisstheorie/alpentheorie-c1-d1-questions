@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 4,
+  "batch": 5,
   "assets": [
     {
       "question_id": "Q93",
@@ -539,6 +539,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine Person steht links neben dem Heck eines Lastwagens vor einer Einmündung."
+    },
+    {
+      "question_id": "Q01",
+      "path": "visuals/assets/q001.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "91903da2ea217b95287196e8ec0623de42eb70752c3fa8e52b99378672a16068",
+      "source_package_asset_sha256": null,
+      "size_bytes": 116440,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "68355d80a2c55437df9b1d5946fbe24a7e4ab6687500b8ce75c8e0b29d4ff73d",
+      "question_content_sha256_owner_snapshot": "68355d80a2c55437df9b1d5946fbe24a7e4ab6687500b8ce75c8e0b29d4ff73d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Closed cap on a believable translucent reservoir, with no steam/opening action. Hot/cold state cannot be inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein geschlossener Deckel sitzt auf einem durchscheinenden Kühlmittelbehälter."
+    },
+    {
+      "question_id": "Q14",
+      "path": "visuals/assets/q014.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "907623941c9e291ec143c592ed7ef8c5a1aaeae4a8e9326633c28d97cc4b667e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 154406,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "edf3b788afb5964626df1729642030c75b00f1e51056268ac83659b9a952da53",
+      "question_content_sha256_owner_snapshot": "edf3b788afb5964626df1729642030c75b00f1e51056268ac83659b9a952da53",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Actual trailer tie-down points connect to case straps; separate thin lid is loose. Not certification of adequate cargo securing and no remediation shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Auf einem offenen Anhänger führen Gurte über Werkzeugkisten zu Zurrpunkten. Ein separater Deckel liegt auf einer Kiste."
+    },
+    {
+      "question_id": "Q44",
+      "path": "visuals/assets/q044.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "37a5209ea3b0ae301a63713f52797f289d62abd340152e4d4bd4d416731fd699",
+      "source_package_asset_sha256": null,
+      "size_bytes": 137602,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated context, blank plate holder replaces malformed plate; scene independently rechecked and encoded to WebP.",
+      "question_content_sha256_pinned": "c1c281d4dab6d18a1c36a02a041aca84846ced8a47f2663a4cb92485fb875310",
+      "question_content_sha256_owner_snapshot": "21730a80781734bc6f245490362891cac4b027d20b5def6d52b46a0a6229bb48",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Blank plate holder; stationary minibus on right paved shoulder outside tunnel with right guardrail. No people, route or preferred action, so both distractor sets fit.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Kleinbus steht rechts auf dem Pannenstreifen vor einer Leitplanke."
+    },
+    {
+      "question_id": "Q64",
+      "path": "visuals/assets/q064.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "2a2d4aa587707c71a2da8cf603e9b55bf5143ab90144ada9603f8fff11264bc3",
+      "source_package_asset_sha256": null,
+      "size_bytes": 160718,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2ec3d8eedd76726b1e7fb777ced29049855e3966c488dc619cd1a148446b42ef",
+      "question_content_sha256_owner_snapshot": "2ec3d8eedd76726b1e7fb777ced29049855e3966c488dc619cd1a148446b42ef",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Realistic dirt tracks lead onto paved roadway; stopped tipper off road. No cleanup or warning response shown, no proof of vehicle identity or class.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Schlammspuren führen von einer Baustelleneinfahrt auf die befestigte Fahrbahn. Ein Kipper steht in der Einfahrt."
+    },
+    {
+      "question_id": "Q31",
+      "path": "visuals/assets/q031.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "db13145e8ab0987e12180b3311c204339db065c877293e4ef9e2f4a648264c38",
+      "source_package_asset_sha256": null,
+      "size_bytes": 127544,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "b5b8d01206e4c784e7bdc7b7419d03c8c2f6ded34d3374b59a3281d0f1894f04",
+      "question_content_sha256_owner_snapshot": "b5b8d01206e4c784e7bdc7b7419d03c8c2f6ded34d3374b59a3281d0f1894f04",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Staged exterior view: rear near sidewalk, cab faces deeper yard. Columns and hedge can restrict visibility. No helper, motion, prescribed response or exact blind area certification.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Lastwagen steht mit dem Heck zum Gehweg in einer Hofeinfahrt."
     }
   ]
 }
