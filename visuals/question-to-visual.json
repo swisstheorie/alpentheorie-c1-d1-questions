@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 7,
+  "batch": 8,
   "assets": [
     {
       "question_id": "Q93",
@@ -929,6 +929,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein langer Lastwagen nähert sich einer Einfahrt rechts. Ein Wagen kommt auf der Gegenfahrbahn entgegen."
+    },
+    {
+      "question_id": "Q27",
+      "path": "visuals/assets/q027.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "3651d4d72c4071e1cdcb0071442e7a5646118aecf2bb1077798dbddd000ada3f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 95938,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "865d23df58fe08c5810478f8ee1edeeb11dad3280b4d093c5fc5220334e874cc",
+      "question_content_sha256_owner_snapshot": "865d23df58fe08c5810478f8ee1edeeb11dad3280b4d093c5fc5220334e874cc",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP review: adult seated in realistic minibus with shoulder and lap portions visible; no hand operating buckle. This models correct belt use, so feedback only. Both records identical; no certification of restraints.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine erwachsene Person sitzt im Kleinbus mit sichtbarem Sicherheitsgurt."
+    },
+    {
+      "question_id": "Q34",
+      "path": "visuals/assets/q034.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "2ac3459c0e4a25b4a5da6e00f4edb2fa4edc87e92ce21de2700be677d59a8433",
+      "source_package_asset_sha256": null,
+      "size_bytes": 131346,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "7ecc7c5946bb46be5ec01fb160a61c6050d13212460621efec2a57ef66b04ec0",
+      "question_content_sha256_owner_snapshot": "7ecc7c5946bb46be5ec01fb160a61c6050d13212460621efec2a57ef66b04ec0",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independently viewed exact WebP: one substantial hard-shell suitcase lies loose on a vacant minibus passenger seat; belt tongue disconnected and no person, corrective action, text or legible brand. Both Q34 bank records match. Newly AI-generated; does not reuse older archive of unclear provenance.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Hartschalenkoffer liegt lose auf einem freien Sitz im Kleinbus."
+    },
+    {
+      "question_id": "Q49",
+      "path": "visuals/assets/q049.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "e5a53f9affcab0db6c2ae85db02f927c28e3a8edc6c1d9bafd1e632b93a4ec57",
+      "source_package_asset_sha256": null,
+      "size_bytes": 122026,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5dd8ee0e6dd51399bd212d4f62d2ab79a2e3ee88358494dfaaeccc23ee2cf09b",
+      "question_content_sha256_owner_snapshot": "5dd8ee0e6dd51399bd212d4f62d2ab79a2e3ee88358494dfaaeccc23ee2cf09b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP review: recognizable mechanical torque wrench and socket aligned with one wheel fastener. No numeric setting, action direction, order or manufacturer-specific claim. Both records match. Illustrates a tool, not a procedure or calibration proof.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Drehmomentschlüssel mit Stecknuss an einer Radmutter."
+    },
+    {
+      "question_id": "Q66",
+      "path": "visuals/assets/q066.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "7a3e66ebbb0562d0b7ae058fbd98aee16700382f20b6185fdfc52be690ae9298",
+      "source_package_asset_sha256": null,
+      "size_bytes": 147260,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8ca7de15540d73bb8382f507d751b7b2606162144cfc9c568cfad7ed1b4b7429",
+      "question_content_sha256_owner_snapshot": "8ca7de15540d73bb8382f507d751b7b2606162144cfc9c568cfad7ed1b4b7429",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP review: parked minibus, visibly coupled enclosed single-axle luggage trailer, adults outside beside bus; no occupants, alternate arrangement or advice depicted. Swiss setting plausible; no occupancy, capacity or approval inferred. Both bank records equal.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Parkierter Kleinbus mit geschlossenem Gepäckanhänger und wartenden Erwachsenen."
+    },
+    {
+      "question_id": "Q76",
+      "path": "visuals/assets/q076.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "96736c2eaf05b6fcca3a741dc30d9eb2d57574e744c2ec67c3262c11e4ea6220",
+      "source_package_asset_sha256": null,
+      "size_bytes": 149396,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5ee283ab725310f73aa3ea99db7c81305571434166f6a5f6005411a7ac201aec",
+      "question_content_sha256_owner_snapshot": "5ee283ab725310f73aa3ea99db7c81305571434166f6a5f6005411a7ac201aec",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP review: identifiable recessed hinged deck tie-down eye, reinforced surround and plausible seated hook and ratchet webbing. Part example only; no load rating or proper securing of an entire load claimed. Both bank records match.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Gurthaken an einer versenkten Zurröse auf der Ladefläche."
     }
   ]
 }
