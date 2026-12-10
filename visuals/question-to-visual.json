@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 5,
+  "batch": 6,
   "assets": [
     {
       "question_id": "Q93",
@@ -669,6 +669,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein Lastwagen steht mit dem Heck zum Gehweg in einer Hofeinfahrt."
+    },
+    {
+      "question_id": "Q86",
+      "path": "visuals/assets/q086.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "d33cf02c374b5a0b634df9383297312f2d027800fa2b16b5a4b1d5e733e404a1",
+      "source_package_asset_sha256": null,
+      "size_bytes": 125086,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "f69c7553ed881f1eaf7d5e22220bde610d935dc167e482ef68cb743fc82eab35",
+      "question_content_sha256_owner_snapshot": "f69c7553ed881f1eaf7d5e22220bde610d935dc167e482ef68cb743fc82eab35",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Narrow open gap between coupled tow vehicle and trailer; plausible hitch; no clearance measurement, steering motion, or compliance proof.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwischen Zugfahrzeug und dem Aufbau des angekuppelten Anhängers ist ein schmaler Abstand sichtbar."
+    },
+    {
+      "question_id": "Q92",
+      "path": "visuals/assets/q092.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "d2b7c6a73d582fd95407b565e1d1a6ac4b2bb8827f246cc0970ad85cb38de85c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 145362,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2f4b945458b69fb68c43dd839f9fa9aa681aeaea2ef860828f39bb72a5aeb7b3",
+      "question_content_sha256_owner_snapshot": "2f4b945458b69fb68c43dd839f9fa9aa681aeaea2ef860828f39bb72a5aeb7b3",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Broad curved water smear, parked wiper blades; no glass crack, failure cause, or proposed remedy. No model-specific OEM claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Breite Wasserstreifen liegen auf der Windschutzscheibe; die Scheibenwischer stehen unten."
+    },
+    {
+      "question_id": "Q28",
+      "path": "visuals/assets/q028.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "eb38ee9db604a1b6a39f9422544a2467fe52b15ef61b313cef8e1accd6662a28",
+      "source_package_asset_sha256": null,
+      "size_bytes": 151628,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "269b400be522b70ee6250d52814ec53efda06408a8f53ca35b713f45a9bdb1ba",
+      "question_content_sha256_owner_snapshot": "269b400be522b70ee6250d52814ec53efda06408a8f53ca35b713f45a9bdb1ba",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Stationary minibus right; car passes on the traffic-side left, same direction; doors closed and no passenger action shown. No speed or safe lateral clearance claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Neben einem Kleinbus am rechten Strassenrand fährt links ein Personenwagen vorbei."
+    },
+    {
+      "question_id": "Q100",
+      "path": "visuals/assets/q100.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "0453048067c63e8139c57be6738fa38003c31e2e7ec950daafb38429d872451a",
+      "source_package_asset_sha256": null,
+      "size_bytes": 118198,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "4d4abf32b878d10b364e9b1661b660e3036d1a5a8d979d78024f1abeedc910b5",
+      "question_content_sha256_owner_snapshot": "4d4abf32b878d10b364e9b1661b660e3036d1a5a8d979d78024f1abeedc910b5",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "One remaining crate on skid with open lateral space; no corrective action, exact prior unloading or mass inference.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Auf der Ladefläche steht eine Kiste. Rechts neben der Kiste ist seitlich Platz frei."
+    },
+    {
+      "question_id": "Q123",
+      "path": "visuals/assets/q123.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "aac9b304795906a428a8f4c4fd9171f6ca9ef067039e93a49960f15590d97f21",
+      "source_package_asset_sha256": null,
+      "size_bytes": 153084,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "c1e084e3fd8204a0877e0ed3ad4d554530fcc1fc8357dd8a45e5d7b89a295aa6",
+      "question_content_sha256_owner_snapshot": "89f8c66d7b05e3af4c9a39a9ddf30fb6e5af877660b37e99792bc7a37e777f04",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Unloaded slack woven strap with visible side cut and realistic fibers; does not show replacement, loaded use, or remedy. Both answer sets supported.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein lose abgelegter Zurrgurt hat am Rand einen sichtbaren Einschnitt."
     }
   ]
 }
