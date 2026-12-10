@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 24,
+  "batch": 25,
   "assets": [
     {
       "question_id": "Q93",
@@ -3139,6 +3139,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Waschdüse am unteren Rand einer mit Reif bedeckten Frontscheibe."
+    },
+    {
+      "question_id": "Q186",
+      "path": "visuals/assets/q186.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "df8aab75abe91a935e11a7ae8008efef81d9fc5e6e0d0bffe7d4087617425f96",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141644,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5e44780fd3d5f8d0143f20e245bebbf13afa77fa006cce00912428212c49b3c2",
+      "question_content_sha256_owner_snapshot": "5e44780fd3d5f8d0143f20e245bebbf13afa77fa006cce00912428212c49b3c2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: compact coach towing one luggage trailer on divided motorway; no speed, mass, official seat count or approval asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Gesellschaftswagen zieht auf einer Autobahn einen geschlossenen Gepäckanhänger."
+    },
+    {
+      "question_id": "Q187",
+      "path": "visuals/assets/q187.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "f4d1750c098c8a818637712ba120a6237054c0049a12a34309552d9be3327b4c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142758,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "353bbb2cdca13c615bd4212f34822bdec83a2640c7a5cda386d4553a510cb821",
+      "question_content_sha256_owner_snapshot": "353bbb2cdca13c615bd4212f34822bdec83a2640c7a5cda386d4553a510cb821",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: axial electric fan and plausible shroud over radiator core, static. No motion or engine state claimed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Kühlerlüfter mit Lüfterrad und Schutzrahmen im Motorraum."
+    },
+    {
+      "question_id": "Q198",
+      "path": "visuals/assets/q198.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "e7580f49a949909311a63b5fe7fe5e9243852fa1db6791cdd2b1116727f5b150",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133654,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "89b16c20772322d0e3a5cb09789a097d105407c55727f9947e5f594ae2798990",
+      "question_content_sha256_owner_snapshot": "89b16c20772322d0e3a5cb09789a097d105407c55727f9947e5f594ae2798990",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: separate rear projecting locker with support brackets; no numerical dimension, removability or vehicle approval inferred. After answer avoids visual priming.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Seitenansicht eines Gesellschaftswagens mit einer separaten Box am Heck."
+    },
+    {
+      "question_id": "Q202",
+      "path": "visuals/assets/q202.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "a9b93418123ae7648b8ccecd2b1d0b52169226f8d62f1a8d41ed2846003acc30",
+      "source_package_asset_sha256": null,
+      "size_bytes": 118190,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "f9e1b91a4f9b510214bb134f3b29939f55b152ce09e3023244c4d5da27d2c630",
+      "question_content_sha256_owner_snapshot": "f9e1b91a4f9b510214bb134f3b29939f55b152ce09e3023244c4d5da27d2c630",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: plausible engine dipstick held clear of engine; no reading, mark, wipe, re-insertion, or temperature shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine behandschuhte Hand hält einen herausgezogenen Ölmessstab über dem Motorraum."
+    },
+    {
+      "question_id": "Q239",
+      "path": "visuals/assets/q239.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "b6d35a67aa83ea0d948485908c6e117382dbb238ce0e732f2e6c70fa1f0d5694",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126522,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "571f24cb986a05da32f73e22ef0d138d2cf847026d0bf54678a9f3c96e93b2f4",
+      "question_content_sha256_owner_snapshot": "571f24cb986a05da32f73e22ef0d138d2cf847026d0bf54678a9f3c96e93b2f4",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: generic plausible dashboard recorder and separate unmarked roll; no paper type, fit or approval asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine unbeschriftete Papierrolle liegt neben dem Fahrtschreiber im Ablagefach."
     }
   ]
 }
