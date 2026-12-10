@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 14,
+  "batch": 15,
   "assets": [
     {
       "question_id": "Q93",
@@ -1839,6 +1839,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein an der Windschutzscheibe befestigtes Navigationsgerät verdeckt einen Teil der Sicht."
+    },
+    {
+      "question_id": "Q265",
+      "path": "visuals/assets/q265.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "c37695ea689476c318833b40cad1dd1de7fb4691a1aae37066796e09533bf7b0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 137502,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "93f0067855a568e79e52cbc23194753a898d9af769ade7ef92c5ef75d50e73e7",
+      "question_content_sha256_owner_snapshot": "93f0067855a568e79e52cbc23194753a898d9af769ade7ef92c5ef75d50e73e7",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: clean dry-looking tires shelved without visible sun, radiator or chemicals. Image does not establish temperature or humidity or imply a storage orientation rule. Example of recommended conditions after answer only.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Reifen auf einem Regal in einem schattigen Lagerraum."
+    },
+    {
+      "question_id": "Q268",
+      "path": "visuals/assets/q268.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "8b4011d041a9dbef1420b733220b5ab2ca33945db279c5d265b0f2e3e8655821",
+      "source_package_asset_sha256": null,
+      "size_bytes": 118448,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "de4f129bf88d058e021411e4e46d2b5466a8c3145215928bfc95b1dfb5a78a15",
+      "question_content_sha256_owner_snapshot": "de4f129bf88d058e021411e4e46d2b5466a8c3145215928bfc95b1dfb5a78a15",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: machine on multiple casters with open floor gap before the closed rear doors. No chock, strap or answer shown; actual mass and door rating are given by the stem, not proved by still.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Maschine auf Rollen steht mit Abstand vor den geschlossenen Hecktüren."
+    },
+    {
+      "question_id": "Q279",
+      "path": "visuals/assets/q279.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "af2a7d478c506411c17a169075a205ed22b1d6baa294e575d37484af5880c1da",
+      "source_package_asset_sha256": null,
+      "size_bytes": 140562,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a95e85ec5c0b75eeaec266916bac730b8f969c2aa3660228cf03d7e58468d5b9",
+      "question_content_sha256_owner_snapshot": "a95e85ec5c0b75eeaec266916bac730b8f969c2aa3660228cf03d7e58468d5b9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: distinct rails and crossbars and hard roof box give a generic rack-plus-load example without masses or outcome. Exact vehicle class and attachment rating are not inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Dachträger und Dachbox auf einem Nutzfahrzeug."
+    },
+    {
+      "question_id": "Q285",
+      "path": "visuals/assets/q285.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "3cd6bf63069377ecad45e7ee5aa2c03ce412b9f98e54adbe51e093052517f30e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 70094,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "855f012ff7ba719e6494bd8379c28029a2ad22ae483184a98120508ab742aec5",
+      "question_content_sha256_owner_snapshot": "855f012ff7ba719e6494bd8379c28029a2ad22ae483184a98120508ab742aec5",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank versions: hood clearly ajar with a narrow gap and plausible visible latch. No action, repair, dashboard, button or advice shown. Exact catch stage and dashboard event are supplied by stem, not by photo; only source citation wording differs.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein schmaler Spalt ist zwischen Motorhaube und Kühlergrill sichtbar."
+    },
+    {
+      "question_id": "Q298",
+      "path": "visuals/assets/q298.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "7609b89d62071605546db6ec4cc3f4e5cc6e5f8075b9d81ddfc4467aceea6055",
+      "source_package_asset_sha256": null,
+      "size_bytes": 137204,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "f793e0ca1e1f26b13551db40e865c99e89c5ade6950bb7378e6bee6d9c1856fd",
+      "question_content_sha256_owner_snapshot": "f793e0ca1e1f26b13551db40e865c99e89c5ade6950bb7378e6bee6d9c1856fd",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: as seen from behind the long bonnet, alignment of stop-line ends is legible but the central segment is obscured. No inference of bumper placement, roadway access or an already correct stop. Genuine-format STOP mark; no brand.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Aus dem Fahrerhaus gesehen verdeckt die Motorhaube einen Teil der Haltelinie."
     }
   ]
 }
