@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 2,
+  "batch": 3,
   "assets": [
     {
       "question_id": "Q93",
@@ -258,6 +258,157 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine glänzende runde Metallscheibe liegt hinter einer dunklen Nabe mit hervorstehenden Gewindebolzen. Rechts greift ein graues Bauteil über den Scheibenrand."
+    },
+    {
+      "question_id": "Q144",
+      "path": "visuals/assets/q144.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "4a48b3b6571bbee588d5f9e4ba57f6883650ace387d5aa96f8d893186c99325b",
+      "source_package_asset_sha256": "4a48b3b6571bbee588d5f9e4ba57f6883650ace387d5aa96f8d893186c99325b",
+      "size_bytes": 44128,
+      "width": 747,
+      "height": 1000,
+      "author": "Osnetwork / Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tire_bubble.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modification_notice": "Verkleinert, Metadaten entfernt und in WebP umgewandelt; kein Beschnitt",
+      "question_content_sha256_pinned": "712bea46009e83b7ad5ad5542ec13f2170661f53f8daeaa743f50fdfbef9f559",
+      "question_content_sha256_owner_snapshot": "712bea46009e83b7ad5ad5542ec13f2170661f53f8daeaa743f50fdfbef9f559",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Full WebP: genuine sidewall protrusion; tire lettering incidental and not instructional; no vehicle-class or damage-origin claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Reifenflanke weist eine deutliche Beule auf."
+    },
+    {
+      "question_id": "Q169",
+      "path": "visuals/assets/q169.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "c7437e9e07207157bb2791d5d9cb8215316733e50ab14af1739b1919ad00736b",
+      "source_package_asset_sha256": "c7437e9e07207157bb2791d5d9cb8215316733e50ab14af1739b1919ad00736b",
+      "size_bytes": 149044,
+      "width": 1200,
+      "height": 822,
+      "author": "Arkelin / Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glaubenbielen_Panoramastrasse_(08)_Postauto.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modification_notice": "Verkleinert, Metadaten entfernt und in WebP umgewandelt; kein Beschnitt",
+      "question_content_sha256_pinned": "8a6ba2787a0e4aee260bc98fd3365e91b8d8221467617aaa9abf2dd6f077a9f1",
+      "question_content_sha256_owner_snapshot": "8a6ba2787a0e4aee260bc98fd3365e91b8d8221467617aaa9abf2dd6f077a9f1",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Authentic narrow Swiss mountain road with oncoming postal bus; no displayed driver instruction, pullout or traffic sign used to infer the answer.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein gelbes Postauto kommt auf einer schmalen Bergstrasse entgegen."
+    },
+    {
+      "question_id": "Q277",
+      "path": "visuals/assets/q277.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "7eb86d78e10f569fa221a5e025b0dd1c8b3cd4a3a04e551145763ad3304de2e9",
+      "source_package_asset_sha256": "7eb86d78e10f569fa221a5e025b0dd1c8b3cd4a3a04e551145763ad3304de2e9",
+      "size_bytes": 86476,
+      "width": 1024,
+      "height": 768,
+      "author": "Willdre (via Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Automobile_starter.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modification_notice": "Unbeschnittenes Original in WebP umgewandelt; keine inhaltliche Änderung.",
+      "question_content_sha256_pinned": "95627dd86be9f6c7fd48fdf86f2d7e87df554397ec9c7c590c09e9c050fdfc27",
+      "question_content_sha256_owner_snapshot": "95627dd86be9f6c7fd48fdf86f2d7e87df554397ec9c7c590c09e9c050fdfc27",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Generic starter, solenoid and pinion retained; no exact model or installation claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ausgebauter Anlasser mit Magnetschalter und kleinem Ritzel."
+    },
+    {
+      "question_id": "Q301",
+      "path": "visuals/assets/q301.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "2e2f31f497415ba396b8f0bc371596803ef488951e35ac1d32d7e805b6ae67ee",
+      "source_package_asset_sha256": "2e2f31f497415ba396b8f0bc371596803ef488951e35ac1d32d7e805b6ae67ee",
+      "size_bytes": 87974,
+      "width": 1200,
+      "height": 800,
+      "author": "DmitryKo (via Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_twin-scroll_turbo.JPG",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modification_notice": "Original ohne Beschnitt auf 1200 Pixel Breite verkleinert und in WebP umgewandelt.",
+      "question_content_sha256_pinned": "00f51ebba33ce7d0a7b17e7f4ef029767f51796bed218dc520a9fcbb42ce3738",
+      "question_content_sha256_owner_snapshot": "00f51ebba33ce7d0a7b17e7f4ef029767f51796bed218dc520a9fcbb42ce3738",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Real educational turbo cutaway photographed; color not proof of flow or brand endorsement.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Fotografiertes Schnittmodell eines Abgasturboladers."
+    },
+    {
+      "question_id": "Q320",
+      "path": "visuals/assets/q320.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "41fe6a5d5ed529325216046e025e9f1e8b02f2d6778870a3f1b9bcc108f2d7fb",
+      "source_package_asset_sha256": "41fe6a5d5ed529325216046e025e9f1e8b02f2d6778870a3f1b9bcc108f2d7fb",
+      "size_bytes": 83100,
+      "width": 1200,
+      "height": 900,
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Felgenschloss-Adapter-92147.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification_notice": "Original ohne Beschnitt auf 1200 Pixel Breite verkleinert und in WebP umgewandelt.",
+      "question_content_sha256_pinned": "99aef8cb8d54e2039b902d1bbc775e34e13d7a9a9baf6331909cfee933c391d7",
+      "question_content_sha256_owner_snapshot": "99aef8cb8d54e2039b902d1bbc775e34e13d7a9a9baf6331909cfee933c391d7",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Wheel lock adapter profile visible; no Ford OEM part or specific fit claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Felgenschlossadapter mit profiliertem Ende und Aussensechskant."
+    },
+    {
+      "path": "visuals/assets/q093.webp",
+      "sha256": "10650726520fc168a9b3eae20d276323a694149a5117f369720eab5a65dd7d82",
+      "size_bytes": 153344,
+      "width": 1280,
+      "height": 889,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gotthard-Strassentunnel_Nord-S%C3%BCd-8921.jpg",
+      "author": "© Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modification_notice": "Auf 1280 × 889 verkleinerte Wikimedia-Fassung; in WebP konvertiert. Keine inhaltliche Änderung. Additional uncropped WebP recompression at original pixel dimensions.",
+      "question_id": "Q258",
+      "placement": "FEEDBACK_ONLY",
+      "reuses_question_asset": "Q93",
+      "source_package_asset_sha256": "f6c3a35617533452b52a1abb904f92f7087cfe38652284b724e4f3819dd361fb",
+      "question_content_sha256_pinned": "1f94a2bcc3e8303d77d4ba486e5a2b3dae4fe60e1442278d90ea3db5c2f0c893",
+      "question_content_sha256_owner_snapshot": "1f94a2bcc3e8303d77d4ba486e5a2b3dae4fe60e1442278d90ea3db5c2f0c893",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Both source and optimized photo reviewed; shows an example of a lay-by, not a broken-down minibus or engine state.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Blick auf eine Nothaltebucht im Gotthard-Strassentunnel."
     }
   ]
 }
