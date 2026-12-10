@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 17,
+  "batch": 18,
   "assets": [
     {
       "question_id": "Q93",
@@ -2229,6 +2229,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine überflutete Unterführung aus dem Fahrerhaus gesehen."
+    },
+    {
+      "question_id": "Q394",
+      "path": "visuals/assets/q394.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "2b02567cd7ba76b5166ad0e7aa37b19a4454991609e4db0f71defd174198255a",
+      "source_package_asset_sha256": null,
+      "size_bytes": 140268,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "7440f1ebffe886349e79def1dc34d1aacbdb6232c8a1d554fb11ddd46cb4c464",
+      "question_content_sha256_owner_snapshot": "7440f1ebffe886349e79def1dc34d1aacbdb6232c8a1d554fb11ddd46cb4c464",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: empty plate bracket on parked goods trailer. Towing vehicle plate and registration supplied by stem, not pictured. No answer shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Sachentransportanhänger ohne hinteres Kontrollschild."
+    },
+    {
+      "question_id": "Q406",
+      "path": "visuals/assets/q406.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "7af8eb820f17233e119afdf6abb8e784f88d2949742d8ac06f768fa3d4122193",
+      "source_package_asset_sha256": null,
+      "size_bytes": 102504,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "376e0f9c7a816a4fea22c3defa998c85b823452d23a43c6ef3a42f31c7e14aa5",
+      "question_content_sha256_owner_snapshot": "376e0f9c7a816a4fea22c3defa998c85b823452d23a43c6ef3a42f31c7e14aa5",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: threaded cap visibly skewed on reservoir attached to master cylinder. Fluid level not inferred, no consequence or tools shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Der Deckel am Bremsflüssigkeitsbehälter sitzt schräg."
+    },
+    {
+      "question_id": "Q420",
+      "path": "visuals/assets/q420.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "0eb3f6b4c2464c8d5fd72d821cf5f67e6dd6eb6fd474b4c127a0db26b082839f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 140016,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "4cd2e983b460bf9b25f1e2bb159ca84fe5b6222d9fa5a35905a609a4828e7060",
+      "question_content_sha256_owner_snapshot": "4cd2e983b460bf9b25f1e2bb159ca84fe5b6222d9fa5a35905a609a4828e7060",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: continuous frost across windshield and visible ice crystals at both resting wiper blades. No procedure shown or model identified.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Vereiste Frontscheibe mit Scheibenwischern in Ruhestellung."
+    },
+    {
+      "question_id": "Q430",
+      "path": "visuals/assets/q430.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "d576689d8bfe6eaf188dc4c2dd02456bd28dbb69ab7135b89262ce9338643430",
+      "source_package_asset_sha256": null,
+      "size_bytes": 136276,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ac236f0688e0dd8906fe459307b71f7edde58d1786cd389822900f1d02ded6ee",
+      "question_content_sha256_owner_snapshot": "ac236f0688e0dd8906fe459307b71f7edde58d1786cd389822900f1d02ded6ee",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: one visibly deformed elongated mounting hole within the bolt circle, beside round holes. No fix or answer shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein länglich verformtes Befestigungsloch an einem abgestellten Rad."
+    },
+    {
+      "question_id": "Q434",
+      "path": "visuals/assets/q434.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "9b92faa055edd3c9ea333b0172609ccf5d4d1720eb154c08154e0158ca2d079a",
+      "source_package_asset_sha256": null,
+      "size_bytes": 97488,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "d394f41bbd17127ea0f25c16a487aecac8da8e73d534c3c083890faa839bbf01",
+      "question_content_sha256_owner_snapshot": "d394f41bbd17127ea0f25c16a487aecac8da8e73d534c3c083890faa839bbf01",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: dark monitor at right A-pillar with plausible exterior camera and no visible right conventional mirror. No certification, exact cause or alternative device status inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Der rechte Kameramonitor im Fahrerhaus ist dunkel."
     }
   ]
 }
