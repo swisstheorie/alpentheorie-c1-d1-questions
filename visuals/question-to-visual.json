@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 21,
+  "batch": 22,
   "assets": [
     {
       "question_id": "Q93",
@@ -2749,6 +2749,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein loses Rohr steckt über dem Griff einer Zurrgurtratsche."
+    },
+    {
+      "question_id": "Q515",
+      "path": "visuals/assets/q515.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "20658de7a56509b77185abd3d08815203ef626572e2735f07f73a4afa3ee95eb",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133790,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "9dbdf1d2fc03da9744086ee80dd2b0c565d3ccaa0c410a82dcd061bdbd1adb85",
+      "question_content_sha256_owner_snapshot": "9dbdf1d2fc03da9744086ee80dd2b0c565d3ccaa0c410a82dcd061bdbd1adb85",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: illustration contrasting longer sharp fragments with smaller fragments. Image cannot identify an actual glass type, compliance or all safety-glass fracture patterns; never pre-display.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Lange scharfkantige und kleinere Glasstücke als Vergleich."
+    },
+    {
+      "question_id": "Q571",
+      "path": "visuals/assets/q571.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "ae1f577fab969534cfcb45017e38b60d523f3f4ccff1fefb26bc132626e15569",
+      "source_package_asset_sha256": null,
+      "size_bytes": 123584,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "560dd4c6c876e9a3ab172d6511d827d599de1cd4116ccb5b0190732547f981ed",
+      "question_content_sha256_owner_snapshot": "560dd4c6c876e9a3ab172d6511d827d599de1cd4116ccb5b0190732547f981ed",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both identical bank rows: visible crack interrupts the metal rim flange, no repair or installation shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Riss am Felgenrand eines abgelegten Rads."
+    },
+    {
+      "question_id": "Q578",
+      "path": "visuals/assets/q578.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "d1e43bce94e917a7d9e8a35f60253db014699eb2d97058032465119b83eeeaf8",
+      "source_package_asset_sha256": null,
+      "size_bytes": 38936,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a6f562b7a94f1e0d6536a18cbc392abe6db4f1a5cb0df71b188889ce67361569",
+      "question_content_sha256_owner_snapshot": "a6f562b7a94f1e0d6536a18cbc392abe6db4f1a5cb0df71b188889ce67361569",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: equivalent rear clusters appear red on both sides, with the vehicle-left visibly brighter. No repairs, absolute intensity, or circuit validation asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Das linke rote Schlusslicht wirkt heller als das rechte."
+    },
+    {
+      "question_id": "Q582",
+      "path": "visuals/assets/q582.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "acf0b86b9be636df18c1e7de4c54de56090783a5a65192bff758115ba02ea919",
+      "source_package_asset_sha256": null,
+      "size_bytes": 115338,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "e216759099403911412d1be21960f681b55badf3ea37e6c88a513ec3b1dd273f",
+      "question_content_sha256_owner_snapshot": "e216759099403911412d1be21960f681b55badf3ea37e6c88a513ec3b1dd273f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: support leg and pad are visibly wholly on an outlined floor hatch. No claim about hidden structure, approval or a remedy.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Der Stützfuss des Kindersitzes steht auf einem Deckel im Fahrzeugboden."
+    },
+    {
+      "question_id": "Q596",
+      "path": "visuals/assets/q596.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "eb3e7552c6ce6acc0043d656c6f192b288f129b9429310db2594ac527c8ee15e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 127406,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "9ab9f40f3f4fb35ed7d6920429b3bb544dfd7acdebcf65abf6d7431d15622d6c",
+      "question_content_sha256_owner_snapshot": "9ab9f40f3f4fb35ed7d6920429b3bb544dfd7acdebcf65abf6d7431d15622d6c",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank rows: visible copper strands where worn cable bends directly over metal lip. Vehicle electrical status and fuse state are not inferred, no repair shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "An einer Metallkante ist die Isolierung eines Kabels aufgescheuert."
     }
   ]
 }
