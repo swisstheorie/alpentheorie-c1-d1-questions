@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 16,
+  "batch": 17,
   "assets": [
     {
       "question_id": "Q93",
@@ -2099,6 +2099,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Auf dem Dach des Kofferaufbaus liegen lose Eisplatten."
+    },
+    {
+      "question_id": "Q347",
+      "path": "visuals/assets/q347.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "f2f4fea455381712cea031a06eb603281ad91338a176f991e498722c22be48da",
+      "source_package_asset_sha256": null,
+      "size_bytes": 128862,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ec071aa2ecd659d3848b538a8d2ea9de76d3b7091cc412b6c561688a829d22c9",
+      "question_content_sha256_owner_snapshot": "ec071aa2ecd659d3848b538a8d2ea9de76d3b7091cc412b6c561688a829d22c9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: matching-looking front tires, no pressure gauge, no measured pressure or temperature inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei ähnlich aussehende Vorderreifen."
+    },
+    {
+      "question_id": "Q357",
+      "path": "visuals/assets/q357.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "b8bddf2b56ddf8e8fdb1946f5e57c24e6aef0d0c311125f82fcf153cdab641fd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 104880,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "bfe8bf9264b96fd53373e1aa5d850a3bdd129ebd9b5332c799590d03c7d523f7",
+      "question_content_sha256_owner_snapshot": "bfe8bf9264b96fd53373e1aa5d850a3bdd129ebd9b5332c799590d03c7d523f7",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: right mirror clearly folded along window in stationary indoor bay; no remedy or departure direction implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Rechts eingeklappter Aussenspiegel in einer Halle."
+    },
+    {
+      "question_id": "Q370",
+      "path": "visuals/assets/q370.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "afce7547eed407642c987b312b408f893e2982dab6ddc37eb3d9752a2bf04a76",
+      "source_package_asset_sha256": null,
+      "size_bytes": 59776,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a8f676a1f6b7102f6d21e6a146c1f823d7a034d9f51385cb775f31e47a494692",
+      "question_content_sha256_owner_snapshot": "a8f676a1f6b7102f6d21e6a146c1f823d7a034d9f51385cb775f31e47a494692",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: thin white daytime running lights on but projectors and fog lights dark in fog; no choice shown, automatic mode not inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Tagfahrleuchten eines Lastwagens im Tagesnebel."
+    },
+    {
+      "question_id": "Q383",
+      "path": "visuals/assets/q383.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "7f2f610120dd09d7c56eb79f84fccb500a62e3ce25753888fcb1fd65eca0db50",
+      "source_package_asset_sha256": null,
+      "size_bytes": 110324,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "919a4cf901ed7bd4572478eef0b3511f0e1dc3e763c6e0a3a98d82c607a36714",
+      "question_content_sha256_owner_snapshot": "919a4cf901ed7bd4572478eef0b3511f0e1dc3e763c6e0a3a98d82c607a36714",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: screw head visibly set into a tread block, not sidewall; no repair method, tyre rating or unobservable damage shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Schraubenkopf in einem Profilblock der Reifenlauffläche."
+    },
+    {
+      "question_id": "Q385",
+      "path": "visuals/assets/q385.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "9d9e6094e331a72a842d663b96bfe8631c8dc4a1200c891923c6d564f29cdb9d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 125158,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "fd249aa706215631a915bfdaadcfd20f551f4b4c3293322ceca5d9990a04155e",
+      "question_content_sha256_owner_snapshot": "fd249aa706215631a915bfdaadcfd20f551f4b4c3293322ceca5d9990a04155e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: opaque flood covers whole underpass, dry approach. No water depth, model or damage inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine überflutete Unterführung aus dem Fahrerhaus gesehen."
     }
   ]
 }
