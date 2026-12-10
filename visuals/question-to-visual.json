@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 12,
+  "batch": 13,
   "assets": [
     {
       "question_id": "Q93",
@@ -1579,6 +1579,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Wasser tropft aus der Heckklappe einer mit Kies beladenen Kippmulde."
+    },
+    {
+      "question_id": "Q188",
+      "path": "visuals/assets/q188.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "9005444e5e04b59d18153e4761d2f678a9c7696a75e1b79014cce0bb6dc2b3da",
+      "source_package_asset_sha256": null,
+      "size_bytes": 145012,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6cc1b9039bcc81b84060499800196f33b99b12ee7fc214e9d3aa357797b9ee4e",
+      "question_content_sha256_owner_snapshot": "6cc1b9039bcc81b84060499800196f33b99b12ee7fc214e9d3aa357797b9ee4e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: adherent fine condensation obscures the view of a parking bay from the cab, with no clearing, controls, setting, or method shown. Stem establishes the side of condensation and recirculation mode.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Blick aus dem Fahrerhaus durch eine stark beschlagene Windschutzscheibe."
+    },
+    {
+      "question_id": "Q205",
+      "path": "visuals/assets/q205.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "6802ef8eed93ba542a07293cd76b7a4f0ae11f0d4a6f20b1866e092430376484",
+      "source_package_asset_sha256": null,
+      "size_bytes": 132758,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "e7108679224229e7e5e341a7dd89511a905312c469672452dcc06d2f9239de42",
+      "question_content_sha256_owner_snapshot": "e7108679224229e7e5e341a7dd89511a905312c469672452dcc06d2f9239de42",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: recessed lens visibly flecked with mud next to the rear handle. No remedy, interface, or cause beyond visible contamination asserted. Directly identifies the lens to check; after response only.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Schlammflecken auf der Linse einer Rückfahrkamera."
+    },
+    {
+      "question_id": "Q234",
+      "path": "visuals/assets/q234.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "e165e46e0f09c65f47f399f7452f2e35abcbb5b5f91298cab81c2bc2a14b1eb9",
+      "source_package_asset_sha256": null,
+      "size_bytes": 81416,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6554d9bf5a3e2ad19bbab558fd70d8424f5c75986f89a8aaef7e989e5d0c332a",
+      "question_content_sha256_owner_snapshot": "6554d9bf5a3e2ad19bbab558fd70d8424f5c75986f89a8aaef7e989e5d0c332a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: minibus parked inside enclosed garage with door fully closed, no heater controls, timer or action shown. Programming is given by the stem alone; source citation differs only.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein parkierter Kleinbus in einer geschlossenen Garage."
+    },
+    {
+      "question_id": "Q235",
+      "path": "visuals/assets/q235.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "c0930b53836b8afd29664cacfa3c4eecea5aac53db4d1b53f2f7ca39570937a4",
+      "source_package_asset_sha256": null,
+      "size_bytes": 120872,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "30be58a0f8c707b57c966e36860ae165d3abb2147c661fbc0023312f82b35966",
+      "question_content_sha256_owner_snapshot": "30be58a0f8c707b57c966e36860ae165d3abb2147c661fbc0023312f82b35966",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: two stationary vehicle corners beside a curb, minor scuff visible, no injury, individuals, police, note, call, remedy or identifying marks. Illustrative scene only; no liability or identity inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei stehende Fahrzeuge am Randstein mit einer sichtbaren Schramme."
+    },
+    {
+      "question_id": "Q242",
+      "path": "visuals/assets/q242.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "2c21fbd8b818441a6cfc39ff558f7e279f17996367606c98c5366297b82a6025",
+      "source_package_asset_sha256": null,
+      "size_bytes": 119256,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8c111cf96b41c675223db4c65f332349f8de527314d410e9d859868af6df72df",
+      "question_content_sha256_owner_snapshot": "8c111cf96b41c675223db4c65f332349f8de527314d410e9d859868af6df72df",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: right exterior mirror from cab shows predominant truck body and only thin adjacent road strip. No adjustment, correct-angle guide, or homologation claimed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Im rechten Aussenspiegel ist vor allem die Fahrzeugseite zu sehen."
     }
   ]
 }
