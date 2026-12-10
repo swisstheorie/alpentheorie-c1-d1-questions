@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 13,
+  "batch": 14,
   "assets": [
     {
       "question_id": "Q93",
@@ -1709,6 +1709,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Im rechten Aussenspiegel ist vor allem die Fahrzeugseite zu sehen."
+    },
+    {
+      "question_id": "Q223",
+      "path": "visuals/assets/q223.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "8a0f44ffb6ef960e5047d6a915d7f5dfd37ed72e354334cd5b7e2b5da8d7a79d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 131162,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "473a5124e7e545c10c94d0bb89150b643b182efc117e0f6dedacd177318f029f",
+      "question_content_sha256_owner_snapshot": "473a5124e7e545c10c94d0bb89150b643b182efc117e0f6dedacd177318f029f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact revised WebP and both matching banks: two vehicles at same height in clearly separate through and right tapering acceleration lanes. Unbranded after revision, no merge, turn signal, instruction or answer shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Fahrzeuge auf gleicher Höhe auf Autobahn und Beschleunigungsstreifen."
+    },
+    {
+      "question_id": "Q226",
+      "path": "visuals/assets/q226.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "219308095e48daab965aac3d3c8acd420a663c634338d80ba24310f9f21864be",
+      "source_package_asset_sha256": null,
+      "size_bytes": 137164,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "9ba482ed911a73f2c6a4991ff2929462d0a7fca5f25fd3209248da65b360cf94",
+      "question_content_sha256_owner_snapshot": "9ba482ed911a73f2c6a4991ff2929462d0a7fca5f25fd3209248da65b360cf94",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact revised WebP and both matching banks: heavy crate blocks its lane, visible traffic and off-road stationary van. Removing grille badges did not change geometry. No phone, warning marker, action or answer; no identification of vehicle at fault.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Holzkiste blockiert einen Fahrstreifen, während auf der Strasse Verkehr herrscht."
+    },
+    {
+      "question_id": "Q252",
+      "path": "visuals/assets/q252.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "db5a14061fb676b13ee8fe33e96a8aadf9b66c97104a3bc1c043127ea092bfd6",
+      "source_package_asset_sha256": null,
+      "size_bytes": 146354,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "f85399f2fcbce0ba847b2cbecad56cdc8fe1e1f5817b0dcac122634605e8aba2",
+      "question_content_sha256_owner_snapshot": "f85399f2fcbce0ba847b2cbecad56cdc8fe1e1f5817b0dcac122634605e8aba2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both matching banks: a timber obstructs both continuous rails of one level crossing track, no warning action or answer cues shown. Stem alone supplies cause, people safe and prior police notification. No collision or injury shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Holzbalken liegt quer über beiden Schienen eines Bahnübergangs."
+    },
+    {
+      "question_id": "Q253",
+      "path": "visuals/assets/q253.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "eb63027ff609032563d8d47d1f41d99fa18d1affc59644875fd478e58f8103dd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 140370,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "199c45c40a219fc67b8e8c03f7891ab3f540fe4d29cf2e0fc1c486b3e0a07040",
+      "question_content_sha256_owner_snapshot": "199c45c40a219fc67b8e8c03f7891ab3f540fe4d29cf2e0fc1c486b3e0a07040",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: clear accessory physically overlaps and partly optically veils inboard right mirror sliver. Generic interior framing alone cannot prove precise driver eye point or approval. No removal or remedy shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein transparenter Regenabweiser verdeckt einen kleinen Teil des rechten Aussenspiegels."
+    },
+    {
+      "question_id": "Q261",
+      "path": "visuals/assets/q261.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "bbeee355245bd86c7e1bfe24fbf62d88dfe78b4c9d99fd2f51f7bad640f40659",
+      "source_package_asset_sha256": null,
+      "size_bytes": 94120,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "06b3e259a35496c6f1537fcc5cbad1d103317c82278fcbd83a3f4c47b48c4e87",
+      "question_content_sha256_owner_snapshot": "06b3e259a35496c6f1537fcc5cbad1d103317c82278fcbd83a3f4c47b48c4e87",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: suction-mounted unit obscures forward view of parking bay even while screen dark. Illustrates why an inactive display can still obstruct; after answer only. No field-angle or clearance claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein an der Windschutzscheibe befestigtes Navigationsgerät verdeckt einen Teil der Sicht."
     }
   ]
 }
