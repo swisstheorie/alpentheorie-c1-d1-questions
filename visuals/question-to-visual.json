@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 25,
+  "batch": 26,
   "assets": [
     {
       "question_id": "Q93",
@@ -3269,6 +3269,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine unbeschriftete Papierrolle liegt neben dem Fahrtschreiber im Ablagefach."
+    },
+    {
+      "question_id": "Q246",
+      "path": "visuals/assets/q246.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "0dea5be243dd0d7c26bd7c4968727760ad34aa89bd2e38462c3a5d3b9de814c0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 107552,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "be924ec2fd40e370be6c4d9431715c5b0bd4316e771003fc1d0cb198a87f29f2",
+      "question_content_sha256_owner_snapshot": "be924ec2fd40e370be6c4d9431715c5b0bd4316e771003fc1d0cb198a87f29f2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: rear-facing empty shell on front passenger seat; illustrative unsuitable position if an airbag stays active as given in stem, no airbag state or correct installation depicted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Leere rückwärtsgerichtete Babyschale auf dem vorderen Beifahrersitz."
+    },
+    {
+      "question_id": "Q256",
+      "path": "visuals/assets/q256.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "1e4256f757a6948eb65fd498c36a0ef4526338c55c37677264593312e56d7568",
+      "source_package_asset_sha256": null,
+      "size_bytes": 131096,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "94c5f9810e0d21e15927ee0481abaa5ba91f2c9821bb30858947786913b0c1f1",
+      "question_content_sha256_owner_snapshot": "94c5f9810e0d21e15927ee0481abaa5ba91f2c9821bb30858947786913b0c1f1",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent retouch recheck: no visible cab mark, seals, insulated doors and refrigeration hardware preserved; no width/thickness/compliance inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Kühlkoffer eines Lastwagens mit geöffneten, gedämmten Hecktüren."
+    },
+    {
+      "question_id": "Q269",
+      "path": "visuals/assets/q269.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "d4d9f27c194ff02425b7e6949b7ef0fcbc9e2b5b9e5bb7ad98e856afbdfab156",
+      "source_package_asset_sha256": null,
+      "size_bytes": 146372,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "b053d4d3b61a39744f4116c5570e9d9b7b6762343efe1d2ba393763d3e3e31ca",
+      "question_content_sha256_owner_snapshot": "b053d4d3b61a39744f4116c5570e9d9b7b6762343efe1d2ba393763d3e3e31ca",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: minibus on right approach of visibly yellow crossing without boarding or prohibition line. No distance, motion, or legality asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Kleinbus befindet sich vor einem gelb markierten Fussgängerstreifen."
+    },
+    {
+      "question_id": "Q299",
+      "path": "visuals/assets/q299.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "07fd1b3248f30a26df3e18a3b96da8f1fb7081e5e276141299049acba8f9a342",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142362,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5b6c51a7102341924f10c3adaa1e074fe86497f9fe9a65db9d7639dd3b311e2d",
+      "question_content_sha256_owner_snapshot": "5b6c51a7102341924f10c3adaa1e074fe86497f9fe9a65db9d7639dd3b311e2d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent retouch recheck: no badge, close stationary vehicles in right travel lane next to an open paved shoulder; no movement, injury, leak or roadworthiness claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Fahrzeuge stehen dicht hintereinander auf der rechten Autobahnspur; der Pannenstreifen daneben ist frei."
+    },
+    {
+      "question_id": "Q308",
+      "path": "visuals/assets/q308.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "9d7ceae2766442fcbd7adc690377c5b336149af41215c290435755ef66afab0f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133352,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "c4a46e919266d2bd9c6a70a80b833cf7da5d562c5049c676ca2fe4ed5eb77348",
+      "question_content_sha256_owner_snapshot": "c4a46e919266d2bd9c6a70a80b833cf7da5d562c5049c676ca2fe4ed5eb77348",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: open kit with compressor, hose and capped blank bottle, without connection, date or instructions; stem supplies condition and expiry.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Geöffnetes Reifenpannenset mit Kompressor, Schlauch und verschlossener Flasche."
     }
   ]
 }
