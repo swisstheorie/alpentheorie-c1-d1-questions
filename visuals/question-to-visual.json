@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 18,
+  "batch": 19,
   "assets": [
     {
       "question_id": "Q93",
@@ -2359,6 +2359,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Der rechte Kameramonitor im Fahrerhaus ist dunkel."
+    },
+    {
+      "question_id": "Q432",
+      "path": "visuals/assets/q432.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "6adfaac12731f1530a0ab056029d20f5ff42d235f9475ca9ba30925964431a36",
+      "source_package_asset_sha256": null,
+      "size_bytes": 123714,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "46d20c513ad70bb212b1af53476408c4e2bceb829458ba0320b5179c53efbaf0",
+      "question_content_sha256_owner_snapshot": "46d20c513ad70bb212b1af53476408c4e2bceb829458ba0320b5179c53efbaf0",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: two separate solid red upright triangular rear reflectors, discernible apart from rectangular taillights. Count and shape show the correct answer; never before answer.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei rote dreieckige Rückstrahler am Anhängerheck."
+    },
+    {
+      "question_id": "Q444",
+      "path": "visuals/assets/q444.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "ec86b7de613e076197a119397dc8b1b99d1fd9c6a43ae8638ec3c29293a69edb",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142864,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "94c1a31354b6c814654a434676c8748500f98b4f57a2f42cd970b7b7dfc303a9",
+      "question_content_sha256_owner_snapshot": "94c1a31354b6c814654a434676c8748500f98b4f57a2f42cd970b7b7dfc303a9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: metal chain and linked side chain visibly fitted around a tyre. No dimensions, approval or method inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Reifen mit montierter Schneekette."
+    },
+    {
+      "question_id": "Q455",
+      "path": "visuals/assets/q455.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "1afdf9eafada543fdf086ecc40e62680d12994bf7814becda73904b82c1545c8",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133200,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "54d50468bee4b563d6a154e30e959fbefa8d2e20f64d8db8968b82abec12d971",
+      "question_content_sha256_owner_snapshot": "54d50468bee4b563d6a154e30e959fbefa8d2e20f64d8db8968b82abec12d971",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact second WebP and both banks: central impact star and extensive cracks across sightline; clear right-hand pullout outside solid edge line and no instrument numerals. No remedy shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Risse in der Frontscheibe verlaufen quer durch das Sichtfeld."
+    },
+    {
+      "question_id": "Q460",
+      "path": "visuals/assets/q460.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "58ce94532bf4ced2d97f53a8625e4bddf1029a8ba0cf4451b7c240e845a836e0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126398,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "62188aa3c6b20b49fbac71e8663d4fe77999a3d81bbc6d594548192f2a588d4c",
+      "question_content_sha256_owner_snapshot": "62188aa3c6b20b49fbac71e8663d4fe77999a3d81bbc6d594548192f2a588d4c",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: steel dock plate still bridges the fixed dock and cargo deck; forklift operator inside the truck. No departure, release, restraint or equipment capacity claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Die Ladebrücke liegt am Laderaum an; darin steht ein Gabelstapler."
+    },
+    {
+      "question_id": "Q472",
+      "path": "visuals/assets/q472.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "27e8b53ca3e57fd8edf5aede0a813430b8f6b547edbad873742e31b9628bb373",
+      "source_package_asset_sha256": null,
+      "size_bytes": 95452,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2c7f90554a3abebf9d60eac1b35b761c1fe699efd696e90991030c0176ab604a",
+      "question_content_sha256_owner_snapshot": "2c7f90554a3abebf9d60eac1b35b761c1fe699efd696e90991030c0176ab604a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both banks: film wraps cartons on pallet, clear space around pallet and no visible restraint. No movement, hazard calculation or securing method shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine umwickelte Kartonpalette steht frei im Laderaum."
     }
   ]
 }
