@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 8,
+  "batch": 9,
   "assets": [
     {
       "question_id": "Q93",
@@ -1059,6 +1059,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Gurthaken an einer versenkten Zurröse auf der Ladefläche."
+    },
+    {
+      "question_id": "Q39",
+      "path": "visuals/assets/q039.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "0a0e77a3d759fe95c3070294680ec5b76f7914e83845d24c6e6c9c78a379b13e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 136704,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "674ecce304d2ac960c9c320cd45b5128ef71ebaa59bb3c1d10cf2f63c717e582",
+      "question_content_sha256_owner_snapshot": "674ecce304d2ac960c9c320cd45b5128ef71ebaa59bb3c1d10cf2f63c717e582",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank records: wet roadway with restored visibility, no distinguishable fog-light cue, no answer action or assertion about controls.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Nasse Strasse bei wieder klarer Sicht."
+    },
+    {
+      "question_id": "Q62",
+      "path": "visuals/assets/q062.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "e7fc60a238f7577f7f2a1dddb37db8715e5203d8283cfdf261323c5ed210d02d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 148190,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "0f4fb755b94e16c6fff1c0fa4a2b791da22bf771eb083928f6b0ea89a667615f",
+      "question_content_sha256_owner_snapshot": "0f4fb755b94e16c6fff1c0fa4a2b791da22bf771eb083928f6b0ea89a667615f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank records: narrow rural road with view obscured by bend, no horn, advice or action depicted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Schmale Landstrasse mit unübersichtlicher Kurve."
+    },
+    {
+      "question_id": "Q118",
+      "path": "visuals/assets/q118.webp",
+      "placement": "QUESTION_CONTEXT_ONLY",
+      "sha256": "ecd561cfe42e5a6efe14fe6044ced31d6ec8c605972c94d19fe36f35e05e07b8",
+      "source_package_asset_sha256": null,
+      "size_bytes": 146642,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "37c0711bb0797030ddeb23a7c5a426da413d99750546d30230b015202ad2df3d",
+      "question_content_sha256_owner_snapshot": "37c0711bb0797030ddeb23a7c5a426da413d99750546d30230b015202ad2df3d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank records: van standing centrally between separate empty paved and dry-grass areas; no selected parking location, signs, smoke, heat effect or instruction.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Lieferwagen steht zwischen einer befestigten Fläche und trockenem Gras."
+    },
+    {
+      "question_id": "Q47",
+      "path": "visuals/assets/q047.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "1f262e39398829137d644bd5fbb1c9079787a42ddddafd247ef847064b57adac",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126240,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "64ffa1eb39a462a4f89a6d93f65f808ec2673e4a0fa5f8cd79f2b684332d7cf6",
+      "question_content_sha256_owner_snapshot": "64ffa1eb39a462a4f89a6d93f65f808ec2673e4a0fa5f8cd79f2b684332d7cf6",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank records: pressure gauge plausibly seated at wheel valve. No pressure reading, manufacturer value or certification of axle pressures. After answer only because it shows checking the pressure.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Reifendruckprüfer am Ventil eines Nutzfahrzeugrads."
+    },
+    {
+      "question_id": "Q70",
+      "path": "visuals/assets/q070.webp",
+      "placement": "FEEDBACK_ONLY",
+      "sha256": "32b6270bf0578601fb25281ddfce38bf5650b53f29875a42ab0b515e208c4870",
+      "source_package_asset_sha256": null,
+      "size_bytes": 99422,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "44b710c2dbc1a29f40f1ded95f1b9224659556a4b32710ecc3759357a4266cd3",
+      "question_content_sha256_owner_snapshot": "16d50d316caeab07ddf880f190ed875a01acc2cd6a402756e179e85ee9b4b1ef",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent exact WebP and both bank records: distinct capped filler necks illustrate separate AdBlue and diesel openings, no pouring or instruction; identify the vehicle-specific opening from actual label/manual, not cap color alone. Updated distractors do not affect fit; after answer only.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei getrennte, verschlossene Einfüllstutzen an einem Nutzfahrzeug."
     }
   ]
 }
