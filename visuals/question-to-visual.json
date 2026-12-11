@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 37,
+  "batch": 38,
   "assets": [
     {
       "question_id": "Q93",
@@ -4829,6 +4829,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein Lastwagen mit weissem Kofferaufbau befindet sich auf einer geneigten Bergstrasse."
+    },
+    {
+      "question_id": "Q231",
+      "path": "visuals/assets/q231.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "64aa7568f555499d98814f711f2213d32fb15fe315625ed6eeb7b6ba66011f2a",
+      "source_package_asset_sha256": "5cdbd3763f207313978d7dd452c3fc4268cd4ef97199d5b7f455ac1da8b48255",
+      "size_bytes": 145628,
+      "width": 1200,
+      "height": 800,
+      "source_url": null,
+      "author": "AlpenTheorie (owner-supplied audit archive)",
+      "license": "Owner-provided AI-generated asset; reuse authorized in this project. Generator and separate license not documented.",
+      "license_url": null,
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "Original owner-supplied WebP re-encoded with no content editing. Illustrates exposed tines only, not approved restraint.",
+      "question_content_sha256_pinned": "5bf3d2f42fd6d7699e58c1962fe5d02e98e80f71c0947d9a06dfa0c8fe866da1",
+      "question_content_sha256_owner_snapshot": "5bf3d2f42fd6d7699e58c1962fe5d02e98e80f71c0947d9a06dfa0c8fe866da1",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Re-encoded exact archive scene; sharp tines and visible webbing preserved. Does not certify complete load restraint.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Anbaugerät mit Zurrgurten und frei liegenden spitzen Zinken auf einer Ladefläche."
+    },
+    {
+      "question_id": "Q332",
+      "path": "visuals/assets/q332.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "bdc5a6600c4ea69271e6214c6b026873e5c4141b9787d1613d5219ed11516839",
+      "source_package_asset_sha256": null,
+      "size_bytes": 119776,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8360457762ead407cd98156a70c7e26f2e31f9436d1a4aa553c73267fd1bd497",
+      "question_content_sha256_owner_snapshot": "8360457762ead407cd98156a70c7e26f2e31f9436d1a4aa553c73267fd1bd497",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Loose wheel and part of truck visible; fit, approval and specifications not asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein loses Rad mit Stahlfelge steht vor einem Nutzfahrzeug."
+    },
+    {
+      "question_id": "Q341",
+      "path": "visuals/assets/q341.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "3106e3611cd51bb7e0732b027f7f954ce7e80d7a33b365c99893c64974356e6e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 121090,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "c7b924a2c420e67d23305a5cfa137c5add6b99f8a518d5441930d85bd01f0012",
+      "question_content_sha256_owner_snapshot": "c7b924a2c420e67d23305a5cfa137c5add6b99f8a518d5441930d85bd01f0012",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "A lowered ceiling crosspiece illustrates an aisle measurement location, not any specified dimension or seating layout compliance.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Mittelgang eines Kleinbusses unter einem vorspringenden Deckenelement."
+    },
+    {
+      "question_id": "Q354",
+      "path": "visuals/assets/q354.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "6548bd039aade49ee185c97192f5e39d519b4e37d530d8aff16367fc1f5c48b3",
+      "source_package_asset_sha256": null,
+      "size_bytes": 129728,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a97b302f744d143694b0b60b6eab9635cde3285b856fd7be2d5566c77c583566",
+      "question_content_sha256_owner_snapshot": "a97b302f744d143694b0b60b6eab9635cde3285b856fd7be2d5566c77c583566",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Pale plume rises by the closed hood of an apparently stationary minibus. Keep after answer because hood position is part of decision. Smoke alone does not prove fire, vehicle model or actions.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Vor der geschlossenen Motorhaube eines Kleinbusses steigt eine helle Rauchschwade auf."
+    },
+    {
+      "question_id": "Q369",
+      "path": "visuals/assets/q369.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "dd625c6b5b8cdc4b62f4c39c927c8c5e55b66bf7d0f7671d3d6f2d61df226e14",
+      "source_package_asset_sha256": null,
+      "size_bytes": 100644,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "74af1742dc7c1cdf875918193947ecbb655d7bb413fd5a4379d5a81ba56743e9",
+      "question_content_sha256_owner_snapshot": "74af1742dc7c1cdf875918193947ecbb655d7bb413fd5a4379d5a81ba56743e9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Camera-like pod next to side window; no view, system functionality, other-side equipment, type approval or certification asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Über dem Seitenfenster eines Lastwagens sitzt ein kleines Kameragehäuse; ein herkömmlicher Aussenspiegel ist auf dieser Seite nicht zu sehen."
     }
   ]
 }
