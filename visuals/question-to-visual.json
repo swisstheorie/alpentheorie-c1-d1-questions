@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 31,
+  "batch": 32,
   "assets": [
     {
       "question_id": "Q93",
@@ -4049,6 +4049,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Blick durch den Mittelgang auf eine verglaste Tür ohne sichtbare Kennzeichnung."
+    },
+    {
+      "question_id": "Q489",
+      "path": "visuals/assets/q489.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "111e0334e6bfb7341a86df8548e95f79ea372e62abdbf9ac965ce9621fe6ecdd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142496,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "50c9c02ea9c7f286fd120cf8f8ac251225425bf71d304937d541ad36007cfc60",
+      "question_content_sha256_owner_snapshot": "50c9c02ea9c7f286fd120cf8f8ac251225425bf71d304937d541ad36007cfc60",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: two pairs on a common plausible axle housing with differential and suspension, valid illustration of dual tires only. No weight or whole vehicle axle count inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Lastwagen-Hinterachse mit je zwei Reifen auf beiden Seiten."
+    },
+    {
+      "question_id": "Q526",
+      "path": "visuals/assets/q526.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "d163bc435e6c3c02aa1e879607832880c3951dac1716d1311e502854d79660cf",
+      "source_package_asset_sha256": null,
+      "size_bytes": 93058,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "7e8dc36aa13698aa192f8608df7e0857cd778c9c7dc06116d950fd040a8635d2",
+      "question_content_sha256_owner_snapshot": "7e8dc36aa13698aa192f8608df7e0857cd778c9c7dc06116d950fd040a8635d2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: generic white van fully inside a closed garage, without operator, vapour, engine activity or model identification.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein weisser Lieferwagen steht in einer Garage mit geschlossenem Tor."
+    },
+    {
+      "question_id": "Q561",
+      "path": "visuals/assets/q561.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "3c1a371f5af50b6af29a2c1b2e36727e4673e1f459e16667f5ad7fe60fce9b2f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 148108,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "0ed6e98fd0997d2950a5862883ae61f3587c68545cb0d49bb3d127fb0a55d6dd",
+      "question_content_sha256_owner_snapshot": "0ed6e98fd0997d2950a5862883ae61f3587c68545cb0d49bb3d127fb0a55d6dd",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: beads and pools of water, wet weave and plausible idle ratchet and hooks. No drying method or manufacturer identification is implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein nasser Zurrgurt mit Ratsche und Haken liegt auf einer regennassen Fläche."
+    },
+    {
+      "question_id": "Q570",
+      "path": "visuals/assets/q570.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "4b4088606b0995a9aaf4e776eb76bc5e0ccce1d2594a8a340ca01a569bee71e1",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126794,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "7067038c017f84499990310f30c595667be0182a265a42ae5b012fd96f0dd094",
+      "question_content_sha256_owner_snapshot": "7067038c017f84499990310f30c595667be0182a265a42ae5b012fd96f0dd094",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: stationary-appearing adult stands in narrow aisle with empty seats. No claim of vehicle motion, standing duration or approval. Pair only with explanation about not remaining there.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Person steht im Mittelgang eines Kleinbusses."
+    },
+    {
+      "question_id": "Q585",
+      "path": "visuals/assets/q585.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "ddd4414a1cbd5ac584465684875fc56d70e73b0d17b02295320c48fea570ff94",
+      "source_package_asset_sha256": null,
+      "size_bytes": 126502,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "41d1c866d352f6488486dec2b9d3050d22d5d37aa32aef4bfd871de72048789e",
+      "question_content_sha256_owner_snapshot": "41d1c866d352f6488486dec2b9d3050d22d5d37aa32aef4bfd871de72048789e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: plausible knot in flat slack woven webbing, with ratchet unattached. Only illustrates the issue after the answer, no working setup or manufacturer identity.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein loses flaches Gurtband mit Knoten neben einer Ratsche."
     }
   ]
 }
