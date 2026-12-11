@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 26,
+  "batch": 27,
   "assets": [
     {
       "question_id": "Q93",
@@ -3399,6 +3399,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Geöffnetes Reifenpannenset mit Kompressor, Schlauch und verschlossener Flasche."
+    },
+    {
+      "question_id": "Q328",
+      "path": "visuals/assets/q328.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "08bb57c0b661c563be83efb57cc811bcdd6dd6dca74a647a26d411669943a185",
+      "source_package_asset_sha256": null,
+      "size_bytes": 124226,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "66e2966581ad4ff0c60357c1f49fd78aeaf4533078e5daf522daaaea1ad2c155",
+      "question_content_sha256_owner_snapshot": "66e2966581ad4ff0c60357c1f49fd78aeaf4533078e5daf522daaaea1ad2c155",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: anti-slip bay, rigid divider and fixed handhold; no passenger, rating, certification or operational recommendation.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Abgetrennter Bereich mit gelbem Haltegriff im Laderaum eines Lastwagens."
+    },
+    {
+      "question_id": "Q340",
+      "path": "visuals/assets/q340.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "e9177f6f29df261e369ccf1c4228d900198681e91bafb2a3b847be3a8b4164fa",
+      "source_package_asset_sha256": null,
+      "size_bytes": 114142,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "c531c58be2ffdb7c38c9b58865fbed2fe6f3b1a6ee93d05868712734b0f0e5f1",
+      "question_content_sha256_owner_snapshot": "c531c58be2ffdb7c38c9b58865fbed2fe6f3b1a6ee93d05868712734b0f0e5f1",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: portable extinguisher secured by base and circumferential support, no legible maintenance date or compliance claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Feuerlöscher mit Druckanzeige sitzt in einer Halterung neben dem Beifahrersitz."
+    },
+    {
+      "question_id": "Q356",
+      "path": "visuals/assets/q356.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "d1f5462c79e285702661fde1f710bb7fb3ba9803240f3bbde08ee61be0bc4183",
+      "source_package_asset_sha256": null,
+      "size_bytes": 79924,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "507eabbf90748fe21489512c040f4dd943e48f3b1f3c2af075e637982e8a3985",
+      "question_content_sha256_owner_snapshot": "507eabbf90748fe21489512c040f4dd943e48f3b1f3c2af075e637982e8a3985",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: removed wheel lying flat, polished outer spoke face upward. Correct option visible, after-answer only; no specific vehicle asserted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein abgenommenes Leichtmetallrad liegt mit der Felgenaussenseite nach oben auf ebenem Boden."
+    },
+    {
+      "question_id": "Q363",
+      "path": "visuals/assets/q363.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "3312f4c013d9c0a7851700af7520483f3a7f78ea898bcee5d420e6ff3ffef25c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 122148,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "bfdafa7a3a1ff9cdcffe808f487fd76c72e32d7cac974cba30da0dc7a573fb44",
+      "question_content_sha256_owner_snapshot": "bfdafa7a3a1ff9cdcffe808f487fd76c72e32d7cac974cba30da0dc7a573fb44",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: casters on lift deck, attached arms and no movement; no demonstrated roll stop or safe procedure. Show only with explanation.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Gitterrollwagen steht auf der Ladebordwand eines Lastwagens."
+    },
+    {
+      "question_id": "Q365",
+      "path": "visuals/assets/q365.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "b67a6c668ca4dfaf590691f5c7a66bb728964b86b7635d195a26065f20d7e826",
+      "source_package_asset_sha256": null,
+      "size_bytes": 125314,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8378a7f88f818c16fe6bcce8eb44a025d922ad26cd5f28da1bad140a82ed3a43",
+      "question_content_sha256_owner_snapshot": "8378a7f88f818c16fe6bcce8eb44a025d922ad26cd5f28da1bad140a82ed3a43",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: reclined empty front passenger seat, unfastened belt and no occupant, adjustment or inference of safety.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Der leere Beifahrersitz eines Kleinbusses ist weit nach hinten geneigt."
     }
   ]
 }
