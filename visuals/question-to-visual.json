@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 33,
+  "batch": 34,
   "assets": [
     {
       "question_id": "Q93",
@@ -4309,6 +4309,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Neben dem Mittelgang eines Kleinbusses ist eine freie Fläche ohne sichtbaren Haltegriff an der Seitenwand."
+    },
+    {
+      "question_id": "Q457",
+      "path": "visuals/assets/q457.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "d19764eeb9b04f77fea0112dee99e45ff54a681c7a6643aef394b5a17b45550c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 97164,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "41cc9822ecbc971c03b3b6d4c566680b71b770e9affba359489cede6e00e0176",
+      "question_content_sha256_owner_snapshot": "41cc9822ecbc971c03b3b6d4c566680b71b770e9affba359489cede6e00e0176",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: one distinct red emitter low to vehicle left, with passive normal lenses; example of one location, no centre exclusion or type approval implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Am Heck eines Kastenwagens leuchtet links unten eine einzelne rote Leuchte."
+    },
+    {
+      "question_id": "Q566",
+      "path": "visuals/assets/q566.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "f6ee6a92e0b45ec810342495386b92434469420bb615c40f5639cddbf9a60090",
+      "source_package_asset_sha256": null,
+      "size_bytes": 118372,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "d37eca8ee79dbcf113010649f505fc2ed572bd4b4baba3035a41e73ad208986c",
+      "question_content_sha256_owner_snapshot": "d37eca8ee79dbcf113010649f505fc2ed572bd4b4baba3035a41e73ad208986c",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: two adjacent tyre casings and a bent capped extension protruding inside outer steel rim opening. Hidden origin and manufacturer are not verifiable.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine abgewinkelte Ventilverlängerung ist durch die Öffnung der äusseren Felge sichtbar."
+    },
+    {
+      "question_id": "Q71",
+      "path": "visuals/assets/q071.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "d14fb63d70cb1a76894c1452f94239c620fa5704a04c30a986922a0eac41009f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 22516,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "7042096a52f9eddeb46c5e983549bee31c56e6114c2add9b166d7c7c6629ec88",
+      "question_content_sha256_owner_snapshot": "7042096a52f9eddeb46c5e983549bee31c56e6114c2add9b166d7c7c6629ec88",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: red oil can with one drop in a dark instrument panel is recognizable. No OEM-specific identity, measuring data, diagnosis or action shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine rote Warnleuchte mit Ölkanne und Tropfen."
+    },
+    {
+      "question_id": "Q80",
+      "path": "visuals/assets/q080.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "4f605ec7a1b18ea3030cb30987305f6e541112f3180af6227675cf0724043cbb",
+      "source_package_asset_sha256": null,
+      "size_bytes": 128368,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "31f4e48194d69e842c0ebc3b047878ea764ca7e0ab6d30b351eaa8b053ea807c",
+      "question_content_sha256_owner_snapshot": "31f4e48194d69e842c0ebc3b047878ea764ca7e0ab6d30b351eaa8b053ea807c",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: ordinary cosmetic bumper scrape with two parked vehicles. No person, collision, responsibility or response depicted.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "An der hinteren Stossstange eines parkierten Autos sind Schrammen zu sehen."
+    },
+    {
+      "question_id": "Q81",
+      "path": "visuals/assets/q081.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "78b267a7b69329a7ef92f7a6ad36a7a3a894916105bf43d031c9877d7b770c2d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 147608,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "569548818e2cb5a0db7218446fe1e4f57c9a31890bcefd161663a4ddcc3d56f4",
+      "question_content_sha256_owner_snapshot": "569548818e2cb5a0db7218446fe1e4f57c9a31890bcefd161663a4ddcc3d56f4",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: two loose tire chains next to a parked truck on winter shoulder. Vehicle's driven axle, actual fit and correct mounting are not shown. No pre-answer placement cue.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei lose Schneeketten liegen neben einem Lastwagen am Strassenrand."
     }
   ]
 }
