@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 41,
+  "batch": 42,
   "assets": [
     {
       "question_id": "Q93",
@@ -5349,6 +5349,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Unter dem Heckstossfänger ist ein rundes Gehäuse mit Schallöffnungen montiert."
+    },
+    {
+      "question_id": "Q170",
+      "path": "visuals/assets/q170.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "dbfd289f0126d357b8bd40543cb800e5da78658881eae9e77256fa20c3e09da1",
+      "source_package_asset_sha256": null,
+      "size_bytes": 86062,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "78f105da7325dfc67f52144ac04edd061dc23f2c60f52df933020f336c5ff052",
+      "question_content_sha256_owner_snapshot": "78f105da7325dfc67f52144ac04edd061dc23f2c60f52df933020f336c5ff052",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Road tunnel split shown from before the fork; illustration only, not proof of a missed turn or authorization of either branch.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Fahrbahnen verzweigen sich in einem Strassentunnel."
+    },
+    {
+      "question_id": "Q184",
+      "path": "visuals/assets/q184.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "efda2756c004e3772fed3d65435a152d20eba9b1080ca42aafccbc000afb8ca0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 132594,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "574ec1d39dc900bd8f05a59626fed7d059de586e8e5c84f63f0a28a190140a42",
+      "question_content_sha256_owner_snapshot": "574ec1d39dc900bd8f05a59626fed7d059de586e8e5c84f63f0a28a190140a42",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Both axles visibly rest on a single platform. Shows full-vehicle weighing only, not separate axle readings, equipment approval, load or driver.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein zweiachsiger Kastenlastwagen steht vollständig auf einer bodenbündigen Waage."
+    },
+    {
+      "question_id": "Q191",
+      "path": "visuals/assets/q191.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "4326305c914ce327c56d35ea27c0b9eeac6d306fa6ed05864dc0b711f6fa6b6c",
+      "source_package_asset_sha256": null,
+      "size_bytes": 144396,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "0b96a069ec2b1df3034088f4dbf6ce481dd761026be4325f5d5556506b408271",
+      "question_content_sha256_owner_snapshot": "0b96a069ec2b1df3034088f4dbf6ce481dd761026be4325f5d5556506b408271",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Surface frost on parked vehicle battery; no charging attempt or proof of frozen electrolyte or voltage.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Fahrzeugbatterie mit Reif auf dem Gehäuse."
+    },
+    {
+      "question_id": "Q193",
+      "path": "visuals/assets/q193.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "03c2b2e01c638d8c17e66c4824ccc208e99e7ff0e8da6d053ed890803a092311",
+      "source_package_asset_sha256": null,
+      "size_bytes": 117798,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2b74437f2e06d02a3e370d40922eaf3814356d1183222d3a69417211b04b8a62",
+      "question_content_sha256_owner_snapshot": "2b74437f2e06d02a3e370d40922eaf3814356d1183222d3a69417211b04b8a62",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Three pedals in a manual footwell; prioritizes the correct subsystem, so after answer only. No action or start interlock operation shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Im Fussraum eines Fahrzeugs sind drei Pedale nebeneinander zu sehen."
+    },
+    {
+      "question_id": "Q197",
+      "path": "visuals/assets/q197.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "a15a67844650483ba2f8c9dffdd711c9cb24d4fbc9d448991108aab4582b1995",
+      "source_package_asset_sha256": null,
+      "size_bytes": 146522,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "3d5863760839647dbe5827623701fa645fb3f537aea938c685534ddb3640b3d7",
+      "question_content_sha256_owner_snapshot": "3d5863760839647dbe5827623701fa645fb3f537aea938c685534ddb3640b3d7",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Unoccupied coach-style passenger compartment with jacket by an aisle. No moving behavior, registration category or standing allowance implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Jacke hängt an einem Sitz neben dem Mittelgang."
     }
   ]
 }
