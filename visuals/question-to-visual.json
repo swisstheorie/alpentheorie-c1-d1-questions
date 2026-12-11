@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 29,
+  "batch": 30,
   "assets": [
     {
       "question_id": "Q93",
@@ -3789,6 +3789,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein Zurrgurt mit Ratsche und Haken liegt neben einer Holzkiste."
+    },
+    {
+      "question_id": "Q510",
+      "path": "visuals/assets/q510.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "7b2733b41403519799420653fd8a9507cad463e2a63f1eb0000229329f500f94",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133004,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ba4bcf178a090f12fa3e44c44e01c306cb61142d803068a1c43a538304e63f13",
+      "question_content_sha256_owner_snapshot": "ba4bcf178a090f12fa3e44c44e01c306cb61142d803068a1c43a538304e63f13",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: two open glazed leaves and plausible hinges, tread and grab rails; no failure, repair or powered operation demonstrated.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Die zweiflügelige Fahrgasttür eines Kleinbusses steht offen."
+    },
+    {
+      "question_id": "Q512",
+      "path": "visuals/assets/q512.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "e7fbe50b50c11f0795c68cb16f7e295c5a9f5bb4239fd0b7052d418e9469624e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 77466,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "635de4353f35e75d4c8853d01f479b3b88e42720fe1448fcd8fa90e9a40a1eb8",
+      "question_content_sha256_owner_snapshot": "635de4353f35e75d4c8853d01f479b3b88e42720fe1448fcd8fa90e9a40a1eb8",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: two attached intact wiper blades held off the windshield of a stationary van. Does not verify vehicle model, ignition or the procedure.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Die beiden vorderen Scheibenwischer sind von der Frontscheibe weggeklappt."
+    },
+    {
+      "question_id": "Q514",
+      "path": "visuals/assets/q514.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "8d4738660842162d48323d3b49f55f64fbd0bd559894be7dcf9d135ba1bb3135",
+      "source_package_asset_sha256": null,
+      "size_bytes": 134498,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "701fc87e4dd1e01a9f8433f253ea9389b6dea50b3b67a90876c9303746faccb9",
+      "question_content_sha256_owner_snapshot": "701fc87e4dd1e01a9f8433f253ea9389b6dea50b3b67a90876c9303746faccb9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel review: two distinct solid red apex-up triangles above separate lamp clusters; rear-right view cannot establish the state of the left side, length or road compliance.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei rote dreieckige Rückstrahler am Heck eines Strassenanhängers."
+    },
+    {
+      "question_id": "Q518",
+      "path": "visuals/assets/q518.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "c309cb795daff65b83c54de5b75db92e0aa3a73dea6a162ac2af7e4dec9ceb14",
+      "source_package_asset_sha256": null,
+      "size_bytes": 149844,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "4413733c1801954e4cb5c7906737a6ea0f1f00f1040dc1748b2552136eee3852",
+      "question_content_sha256_owner_snapshot": "4413733c1801954e4cb5c7906737a6ea0f1f00f1040dc1748b2552136eee3852",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: dusty generic ratchet strap, with webbing and hooks, but no manufacturer identification, cleaning cue or assertion of serviceability.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein staubiger Zurrgurt mit Ratsche und Haken liegt auf einer Werkbank."
+    },
+    {
+      "question_id": "Q567",
+      "path": "visuals/assets/q567.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "b64e367a7d542a167a7a3718badf5a16dbf413378fefeadbe0d847dec91d8bb8",
+      "source_package_asset_sha256": null,
+      "size_bytes": 134388,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "76d8737cae8b1de1dbaa811d65874f39b111cdf43114151b4f70197e3746574e",
+      "question_content_sha256_owner_snapshot": "76d8737cae8b1de1dbaa811d65874f39b111cdf43114151b4f70197e3746574e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: empty space at loading dock illustrates the cleared area after answering. Not the scenario described by the stem and not evidence of a safe manoeuvre.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwischen dem Heck eines Lastwagens und der Laderampe ist der Zwischenraum frei."
     }
   ]
 }
