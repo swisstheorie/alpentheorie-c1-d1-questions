@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 32,
+  "batch": 33,
   "assets": [
     {
       "question_id": "Q93",
@@ -4179,6 +4179,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein loses flaches Gurtband mit Knoten neben einer Ratsche."
+    },
+    {
+      "question_id": "Q452",
+      "path": "visuals/assets/q452.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "ac56c9d042c4ca33465fdec0c412a1affbe8ed422c56a5102e21bc5cd4d1749d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 145162,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "fdd149048e85985b0eb6722e4edf578a8f33d23383588ccc937aea517e939239",
+      "question_content_sha256_owner_snapshot": "fdd149048e85985b0eb6722e4edf578a8f33d23383588ccc937aea517e939239",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: plausible truck front wheel beside scuffed concrete, nothing implying vehicle motion or a diagnosis.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Das Vorderrad eines Lastwagens steht dicht an einer abgeschürften Betonkante."
+    },
+    {
+      "question_id": "Q461",
+      "path": "visuals/assets/q461.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "56d5bd83a2e82fc24acf0a5bae418e178fcce7ccaed9e4fd4528f72420e8ccf6",
+      "source_package_asset_sha256": null,
+      "size_bytes": 143776,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "114acd60e65dc3515be8726831d1a3368ea9466abab3629777bb8eb26a6d6b70",
+      "question_content_sha256_owner_snapshot": "114acd60e65dc3515be8726831d1a3368ea9466abab3629777bb8eb26a6d6b70",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: edited railway deck and wheels free of invented straps. Closed parked-appearing minibus on generic covered wagon; no confirmation of operator, motion, licensing or procedure.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein weisser Kleinbus steht auf einem überdachten Eisenbahn-Verladewagen."
+    },
+    {
+      "question_id": "Q462",
+      "path": "visuals/assets/q462.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "97a19bffb7f007afd49af74f7536ad3b89c1622a6bf0f35d3c01e17e96bff37f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133406,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "df1c8b83db7894dba911ceb1d2465635e81dac2bde0c1b02934306751fa5b33a",
+      "question_content_sha256_owner_snapshot": "df1c8b83db7894dba911ceb1d2465635e81dac2bde0c1b02934306751fa5b33a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: minibus beside recessed tracks, no tram or passenger drop-off shown; actual distance, stop and permission not established.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein weisser Kleinbus befindet sich auf einer Strasse neben Strassenbahnschienen."
+    },
+    {
+      "question_id": "Q498",
+      "path": "visuals/assets/q498.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "cdee7e1dc2e25837e3844abf44f4e35225b893d48ca0e6eb95f1a1b5d988502b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 132454,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "da61733a78439e1160a2bb526f610c4e5e10a7187fb274ee3f64a7851bb19b8a",
+      "question_content_sha256_owner_snapshot": "da61733a78439e1160a2bb526f610c4e5e10a7187fb274ee3f64a7851bb19b8a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: three adults on pedestrian paving separated from parking by fence. Unbranded parked-appearing door-open minibus; no fumes, engine state or source established.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Drei Personen stehen auf einer vom Parkplatz abgetrennten Fläche; dahinter steht ein Kleinbus mit offener Tür."
+    },
+    {
+      "question_id": "Q521",
+      "path": "visuals/assets/q521.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "cb2ac48e67d1bddeee52d0219f02a65481d5a8b7257f4f954e582e598ef66f00",
+      "source_package_asset_sha256": null,
+      "size_bytes": 128334,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "271c68eef69396fbe95f8726cbec658b4b92909dfb87310cebdeee7614d9fd9a",
+      "question_content_sha256_owner_snapshot": "271c68eef69396fbe95f8726cbec658b4b92909dfb87310cebdeee7614d9fd9a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: open area next to aisle is shown without adjacent side grip. No approval to stand, repair state or occupied journey is demonstrated.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Neben dem Mittelgang eines Kleinbusses ist eine freie Fläche ohne sichtbaren Haltegriff an der Seitenwand."
     }
   ]
 }
