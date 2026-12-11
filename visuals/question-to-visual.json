@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 28,
+  "batch": 29,
   "assets": [
     {
       "question_id": "Q93",
@@ -3659,6 +3659,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine lose, durchsichtige Schutzfolie liegt im Mittelgang eines Kleinbusses."
+    },
+    {
+      "question_id": "Q409",
+      "path": "visuals/assets/q409.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "77077909edc2cf6388ad902a9ae3191ab990150d0ef1666b6c4b2e99d8afcccd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142840,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "1a58d2158d043824c2920ad71af64f7d8924ad2d927dccfbd2d37e5110e1df9b",
+      "question_content_sha256_owner_snapshot": "1a58d2158d043824c2920ad71af64f7d8924ad2d927dccfbd2d37e5110e1df9b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent static pixel review: familiar three-pedal layout with a smooth scratched brake face between patterned clutch and narrow vertical accelerator. No repair cue.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Drei Fahrzeugpedale; das mittlere Bremspedal hat eine glatte Metallfläche."
+    },
+    {
+      "question_id": "Q454",
+      "path": "visuals/assets/q454.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "f040bc061365461f9b35106b51995478084de22be270e037f55e0d8f65ba560f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 120824,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "efc7c522e4c2cfda71f6afa7c9e0a82d03853e8423502252783ca4e690fc7cd1",
+      "question_content_sha256_owner_snapshot": "efc7c522e4c2cfda71f6afa7c9e0a82d03853e8423502252783ca4e690fc7cd1",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel review: recessed mounted valve visible inside the wheel opening; illustrates placement only, not debris behaviour or homologation.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Reifenventil liegt zurückgesetzt in der Öffnung einer Nutzfahrzeugfelge."
+    },
+    {
+      "question_id": "Q459",
+      "path": "visuals/assets/q459.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "6ca4c58768e28d9c99499d32932e99b8b4b246d1f388516374b62ea39b6ef0bc",
+      "source_package_asset_sha256": null,
+      "size_bytes": 115648,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "953fd99845d77f5ee93aac295037af29daa1cba21066e05c77a3a2e2314dac46",
+      "question_content_sha256_owner_snapshot": "953fd99845d77f5ee93aac295037af29daa1cba21066e05c77a3a2e2314dac46",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel review: equally sized crates rest unstacked on cargo floor. No relative weight, solution, or secure-road-transport implication.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Gleich grosse Holzkisten stehen ungestapelt im offenen Laderaum."
+    },
+    {
+      "question_id": "Q485",
+      "path": "visuals/assets/q485.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "4f76ad8df58c54c1bba49320e61121ca4ef1e5d6bfff6ac117e17749254cce9e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 134208,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "25b6011974c313101e54c7feed1da38db45db55e911c322c2931f3a82c374aa3",
+      "question_content_sha256_owner_snapshot": "25b6011974c313101e54c7feed1da38db45db55e911c322c2931f3a82c374aa3",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel review: red portal signal and smoke-free open entrance visible; minibus remains outside and the image does not show whether it is moving or stopping.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Vor einem Strassentunnel mit rotem Lichtsignal befindet sich ein Kleinbus."
+    },
+    {
+      "question_id": "Q513",
+      "path": "visuals/assets/q513.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "27fabd911fdaa5cfd49b77d1941b555edffc15fd199933f209c8f7e4e451c806",
+      "source_package_asset_sha256": null,
+      "size_bytes": 139812,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a87a5b5adb05ac465747d65672996dfc4bbb503fe1d518a4e2385f0a99caab2f",
+      "question_content_sha256_owner_snapshot": "a87a5b5adb05ac465747d65672996dfc4bbb503fe1d518a4e2385f0a99caab2f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixels confirm recognizable ratchet, webbing and stitched hooks lying loose beside a grounded crate. No lifted load, solution, or usable rating implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Zurrgurt mit Ratsche und Haken liegt neben einer Holzkiste."
     }
   ]
 }
