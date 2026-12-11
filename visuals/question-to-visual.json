@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 39,
+  "batch": 40,
   "assets": [
     {
       "question_id": "Q93",
@@ -5089,6 +5089,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Freiliegende Radnabe mit fünf vorstehenden Gewindebolzen."
+    },
+    {
+      "question_id": "Q468",
+      "path": "visuals/assets/q468.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "81622e988151b53a413cd7decfd5ba2b5e17327829ebfbcd150ed734f4c9249b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 60402,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2ab98ed9cd5a5b97e27057cdfde558b2c14cbf9444fdeb82dd45ff59a3754d4a",
+      "question_content_sha256_owner_snapshot": "2ab98ed9cd5a5b97e27057cdfde558b2c14cbf9444fdeb82dd45ff59a3754d4a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Mirror bracket and softly reflected road are visible. Not proof of vibration, movement, or a mounting defect.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Aussenspiegel am Fahrzeug zeigt ein unscharfes Bild der Strasse."
+    },
+    {
+      "question_id": "Q483",
+      "path": "visuals/assets/q483.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "8d61d5c37c921f572988199915a5ce830c34b30c1d93c772fc3884d066c95d34",
+      "source_package_asset_sha256": null,
+      "size_bytes": 121620,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "5e84b8222a2058dc4a6e313958185c070d54ee1312c35eea8ff55416b52fa8cc",
+      "question_content_sha256_owner_snapshot": "5e84b8222a2058dc4a6e313958185c070d54ee1312c35eea8ff55416b52fa8cc",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Inspection context with a partially open curtain and visible side gap. Does not assert a fully closed curtain, roadworthy restraint, or body certification.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwischen den Holzkisten und der teilweise geöffneten Seitenplane ist ein Zwischenraum sichtbar."
+    },
+    {
+      "question_id": "Q496",
+      "path": "visuals/assets/q496.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "271b651236f78f5b17205e00f95aa509fcbdf2b905b9065c2d9b38afc607896b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 121852,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8a2795d003dc6ec3b7008a0b90883e694b7caf1499ae719aa366a3345dca2572",
+      "question_content_sha256_owner_snapshot": "8a2795d003dc6ec3b7008a0b90883e694b7caf1499ae719aa366a3345dca2572",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Wooden crate next to a load-space wall illustrates proximity only, not orientation, capacity, or sufficient restraint.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine grosse Holzkiste steht dicht an einer Wand des Laderaums."
+    },
+    {
+      "question_id": "Q522",
+      "path": "visuals/assets/q522.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "6c14c3d197d496bc257ab08229e26bd91c1af6ccb32281c81aa6a4f33cd7d7e4",
+      "source_package_asset_sha256": null,
+      "size_bytes": 145090,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "75759de7439cfe72831099d80f7112dc7d25eb5e7deb60f4579892881b93cd74",
+      "question_content_sha256_owner_snapshot": "75759de7439cfe72831099d80f7112dc7d25eb5e7deb60f4579892881b93cd74",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Two consecutive passenger-seat rows with a visible gap; does not encode 57 cm or approval, measurement points, or capacity.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwischen zwei hintereinander angeordneten Sitzreihen ist der Fussraum sichtbar."
+    },
+    {
+      "question_id": "Q535",
+      "path": "visuals/assets/q535.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "4d1c6b387793ba61f2084ac8b455e49eabc11671ee98972e9ce8486fb8c7e351",
+      "source_package_asset_sha256": null,
+      "size_bytes": 119728,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "1da50834a5250026c9cb76f39a3a782503d99a2ab2dac3a69d5f2e73e0d93d21",
+      "question_content_sha256_owner_snapshot": "1da50834a5250026c9cb76f39a3a782503d99a2ab2dac3a69d5f2e73e0d93d21",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Generic wheel-well hose and metal line connection, no vehicle model, post-repair condition or workshop procedure can be inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine starre Leitung ist über eine Verschraubung mit einem flexiblen Schlauch verbunden."
     }
   ]
 }
