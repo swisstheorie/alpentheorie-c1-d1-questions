@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 30,
+  "batch": 31,
   "assets": [
     {
       "question_id": "Q93",
@@ -3919,6 +3919,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Zwischen dem Heck eines Lastwagens und der Laderampe ist der Zwischenraum frei."
+    },
+    {
+      "question_id": "Q495",
+      "path": "visuals/assets/q495.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "56147da25aa3dc68d3783885987c82f7de45629e4fe999daad2d3a3cad1d7c73",
+      "source_package_asset_sha256": null,
+      "size_bytes": 145284,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "d458be712e09ec2ca869dd732c78c7a07a1aaf0e542907b934538b2b9077ab19",
+      "question_content_sha256_owner_snapshot": "d458be712e09ec2ca869dd732c78c7a07a1aaf0e542907b934538b2b9077ab19",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: two fenced ponies with a closed parked rigid box truck; no loading, permit, certification or animal transport gear claimed. Simulated plate removed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Ponys stehen in einem eingezäunten Auslauf, daneben steht ein Lastwagen mit geschlossenem Kofferaufbau."
+    },
+    {
+      "question_id": "Q557",
+      "path": "visuals/assets/q557.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "ac61211bb43802cfac16ab80479c0a0ded39db46419a97085e0e9db26451ddf4",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141730,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2e362ca655fa1c8a4bb07d3c39528c373dc65ff19cb274567436e270e15412b2",
+      "question_content_sha256_owner_snapshot": "2e362ca655fa1c8a4bb07d3c39528c373dc65ff19cb274567436e270e15412b2",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixels confirm facing paired seat rows and distinct seatbacks; an illustration of orientation, not scale, clearance, measurement or approval.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Sitzreihen stehen sich im Innenraum eines Kleinbusses gegenüber."
+    },
+    {
+      "question_id": "Q579",
+      "path": "visuals/assets/q579.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "f61dc80c69b3b6dfa66f4b1ba79498398fd811c6732a366d66ca226e7551888f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 133350,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "12f2216d387911411a8c3e54f846561e34fa67f35c883b00af8a04c521ca5468",
+      "question_content_sha256_owner_snapshot": "12f2216d387911411a8c3e54f846561e34fa67f35c883b00af8a04c521ca5468",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixels confirm window units resting on a supported metal A-frame in a parked truck, with uneven wet ground alongside. No depiction of unloading, rack-to-vehicle lashing validity or bearing strength.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Transportgestell mit Fensterelementen steht auf einem Lastwagen neben unebenem Baustellenboden."
+    },
+    {
+      "question_id": "Q580",
+      "path": "visuals/assets/q580.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "5fb06c74bb5c42dc35850810a485c537f1c922451d0584041cd94ecad210a5f8",
+      "source_package_asset_sha256": null,
+      "size_bytes": 124602,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "844b34dac3217db2735ba49cd032e9e12dbdb66fa149a92ff852b703102090cd",
+      "question_content_sha256_owner_snapshot": "844b34dac3217db2735ba49cd032e9e12dbdb66fa149a92ff852b703102090cd",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: blank instrument display and crate on passenger-side platform partly obstructing sightline. No certification of fit, lashing attachments or safe operation.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine Kiste mit Gurt auf der Ladefläche neben dem Führersitz verdeckt einen Teil der Sicht nach rechts."
+    },
+    {
+      "question_id": "Q593",
+      "path": "visuals/assets/q593.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "21546bdb67177523407276e69e7aff7f9d74a8a8763d4ddf8935dda82d235ae2",
+      "source_package_asset_sha256": null,
+      "size_bytes": 147204,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "bef8c7296acfb807d2a0d64e93e9116d454de01700c463f92c14ec87562ab333",
+      "question_content_sha256_owner_snapshot": "bef8c7296acfb807d2a0d64e93e9116d454de01700c463f92c14ec87562ab333",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixels confirm usable illustration of an unmarked glazed doorway in a small passenger vehicle. Does not establish function, legal exit status, or status of other exits.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Blick durch den Mittelgang auf eine verglaste Tür ohne sichtbare Kennzeichnung."
     }
   ]
 }
