@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 27,
+  "batch": 28,
   "assets": [
     {
       "question_id": "Q93",
@@ -3529,6 +3529,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Der leere Beifahrersitz eines Kleinbusses ist weit nach hinten geneigt."
+    },
+    {
+      "question_id": "Q390",
+      "path": "visuals/assets/q390.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "00de9e4a83305535fdd46848cb351486d815673b939b83c492a5a74925e10985",
+      "source_package_asset_sha256": null,
+      "size_bytes": 109196,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "27d8a172f56b31ea6dd0566380c2fb7644c59970ce2c6ee11ac5883c6f211c9e",
+      "question_content_sha256_owner_snapshot": "27d8a172f56b31ea6dd0566380c2fb7644c59970ce2c6ee11ac5883c6f211c9e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: empty of people and parked; small dog sits in closed ventilated carrier. Attachment is not evidenced, and this is not represented as a safe or secured transport setup.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein kleiner Hund sitzt in einer geschlossenen Transportbox im Laderaum eines Kleinbusses."
+    },
+    {
+      "question_id": "Q412",
+      "path": "visuals/assets/q412.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "0b4522af5278242859d5d54a841fa572f2e12a57e9109c44172ec2e0f6e739e0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 88320,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "cd0a898f51027236c5e4969db821787cec38180010582847565c9d465b5ef63d",
+      "question_content_sha256_owner_snapshot": "cd0a898f51027236c5e4969db821787cec38180010582847565c9d465b5ef63d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: physically plausible hinges and lateral projection while parked; no diagnosis or presence/absence of door catch inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Die rechte Hecktür eines Kastenlastwagens steht seitlich über den Aufbau hinaus."
+    },
+    {
+      "question_id": "Q425",
+      "path": "visuals/assets/q425.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "47d217fb6849abfeec8fb11d54757efd18db1c414f0e08bf5255eb0984945815",
+      "source_package_asset_sha256": null,
+      "size_bytes": 127512,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "0948036f4fa2f049e51dce85785370b91c3b6cd3d9dda5f6a9928f698a5b0718",
+      "question_content_sha256_owner_snapshot": "0948036f4fa2f049e51dce85785370b91c3b6cd3d9dda5f6a9928f698a5b0718",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: standalone seat by wheel, visibly separate passenger seats. Correct alternative shown only after answer; no vehicle approval claimed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein einzelner Führersitz am Lenkrad und getrennte Fahrgastsitze dahinter."
+    },
+    {
+      "question_id": "Q428",
+      "path": "visuals/assets/q428.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "fec4dd844e631d291f67141c604c5337f9c448c6866650d514e2f9a556fbd763",
+      "source_package_asset_sha256": null,
+      "size_bytes": 147024,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8bf7ef01b36a91be9c7bce8f474ece2fcacf995432115dfc740eff1e732da869",
+      "question_content_sha256_owner_snapshot": "8bf7ef01b36a91be9c7bce8f474ece2fcacf995432115dfc740eff1e732da869",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: plausible air bellow between frame and suspension beam, with no ride height or control setting shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Luftfederbalg ist unter dem Aufbau eines Lastwagens an der Laderampe sichtbar."
+    },
+    {
+      "question_id": "Q449",
+      "path": "visuals/assets/q449.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "aa69987dc2c48450452d5c5a8a73a384abf4da809cff2c72bc203ffb45a86f0f",
+      "source_package_asset_sha256": null,
+      "size_bytes": 130734,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "d4bfa2b457ad2f56e9283be3c39ca447dac779436d9a0f07603e3f7de7542aa8",
+      "question_content_sha256_owner_snapshot": "d4bfa2b457ad2f56e9283be3c39ca447dac779436d9a0f07603e3f7de7542aa8",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-10",
+        "evidence": "Independent pixel review: loose transparent material distinctly raised and creased across aisle. Obstruction is obvious, keep after answer.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine lose, durchsichtige Schutzfolie liegt im Mittelgang eines Kleinbusses."
     }
   ]
 }
