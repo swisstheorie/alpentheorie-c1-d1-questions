@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 38,
+  "batch": 39,
   "assets": [
     {
       "question_id": "Q93",
@@ -4959,6 +4959,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Über dem Seitenfenster eines Lastwagens sitzt ein kleines Kameragehäuse; ein herkömmlicher Aussenspiegel ist auf dieser Seite nicht zu sehen."
+    },
+    {
+      "question_id": "Q379",
+      "path": "visuals/assets/q379.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "c83f1897afdbd4d0777173eb3b7c2ba49bb77c96638cb2cd6ca0e18b59e19c15",
+      "source_package_asset_sha256": null,
+      "size_bytes": 121528,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "75be05344f0d8b5798909fa14990c8ab20a119369fe8b53449494a160e7e8b40",
+      "question_content_sha256_owner_snapshot": "75be05344f0d8b5798909fa14990c8ab20a119369fe8b53449494a160e7e8b40",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Generic blank chart discs with concentric rings and center notches, non-operational. No brand, approval, calibration, record, or provider cue.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Drei unbeschriftete runde Schaublätter liegen auf einer dunklen Fläche."
+    },
+    {
+      "question_id": "Q429",
+      "path": "visuals/assets/q429.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "4207d260f365c4f70b2018be3378dfc6262f2000ab6fe1cd0db657bac4d83e88",
+      "source_package_asset_sha256": null,
+      "size_bytes": 108294,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "3a579ac5940c024c27b72c571bc85037c7513a6f52c7df388bf554c75795fd7f",
+      "question_content_sha256_owner_snapshot": "3a579ac5940c024c27b72c571bc85037c7513a6f52c7df388bf554c75795fd7f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Mounted tyre has no visible cut or failure; appearance does not establish either pressure or internal condition.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein montierter Nutzfahrzeugreifen ohne sichtbaren äusseren Schnitt."
+    },
+    {
+      "question_id": "Q442",
+      "path": "visuals/assets/q442.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "928a691a81c847bf48cefc6cdfa308fbea2d0cd22efaa416b60b186c68e9140b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 105462,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "268c6a6948ca33a4cc7a17a36c39c2303dff268c3d9a2f953ba8006214b351da",
+      "question_content_sha256_owner_snapshot": "268c6a6948ca33a4cc7a17a36c39c2303dff268c3d9a2f953ba8006214b351da",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Exposed friction-brake disc and caliper/hose illustrate components, not drivetrain or service condition.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Freiliegende Bremsscheibe mit Bremssattel bei abgenommenem Rad."
+    },
+    {
+      "question_id": "Q446",
+      "path": "visuals/assets/q446.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "6a07687eaf276f3a13c038eb1dbbd7a41ffd4964edb51f9e14f12f477ac5d89d",
+      "source_package_asset_sha256": null,
+      "size_bytes": 98988,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6c3b7076b821646dc4ae4d76114a38785b64cd4f0460f7d8a6fa4530f1796a55",
+      "question_content_sha256_owner_snapshot": "6c3b7076b821646dc4ae4d76114a38785b64cd4f0460f7d8a6fa4530f1796a55",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Separate square body-mounted lamp appears off, which cues the correct behavior: show only after answering. No coupling or approval claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine quadratische Leuchte sitzt oben an der Heckecke des Fahrzeugaufbaus."
+    },
+    {
+      "question_id": "Q458",
+      "path": "visuals/assets/q458.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "abda3bcfa8dc1720b06bac19ce31304c61721a04006b814d955e58b30068dc13",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141594,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "f12d6abf5144b4687de71acbda42418bfe2102e431662b4a0d15341fc251eaf4",
+      "question_content_sha256_owner_snapshot": "f12d6abf5144b4687de71acbda42418bfe2102e431662b4a0d15341fc251eaf4",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Five studs visible on a bare stationary wheel hub; component reference only, no motion, connector fit or fault inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Freiliegende Radnabe mit fünf vorstehenden Gewindebolzen."
     }
   ]
 }
