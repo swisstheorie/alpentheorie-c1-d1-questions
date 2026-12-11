@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 40,
+  "batch": 41,
   "assets": [
     {
       "question_id": "Q93",
@@ -5219,6 +5219,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Eine starre Leitung ist über eine Verschraubung mit einem flexiblen Schlauch verbunden."
+    },
+    {
+      "question_id": "Q524",
+      "path": "visuals/assets/q524.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "2c9dcd5427ccd1e4a53a9909184c97e155cdac107c89084d949a9574f839cca6",
+      "source_package_asset_sha256": null,
+      "size_bytes": 138952,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8b170f2dfc4480ee15809f0adde745fb5068ee5701eac2d522a8f2ee1685d6df",
+      "question_content_sha256_owner_snapshot": "8b170f2dfc4480ee15809f0adde745fb5068ee5701eac2d522a8f2ee1685d6df",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Two groups of wheel bolts are shown, without endorsing either as matching the manufacturer model, required quantity, or torque.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Gruppen unterschiedlich geformter Radschrauben liegen getrennt auf einer Werkbank."
+    },
+    {
+      "question_id": "Q589",
+      "path": "visuals/assets/q589.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "b4117948afc2fbe7d39cbecbd18a41d9fabd4b1137592c4772bab6f8d7b58754",
+      "source_package_asset_sha256": null,
+      "size_bytes": 140546,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ad564735a6573cd3fda730e57dd4c9a04626a109ecb72b8a6dd8fe71e5729ad0",
+      "question_content_sha256_owner_snapshot": "ad564735a6573cd3fda730e57dd4c9a04626a109ecb72b8a6dd8fe71e5729ad0",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Strap visibly enters and leaves a sleeve draped across a crate edge. Still does not prove glide, material certification, tension, or ready-to-drive restraint.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein schwarzer Schutzschlauch umhüllt ein gelbes Gurtband an der Kante einer Holzkiste."
+    },
+    {
+      "question_id": "Q590",
+      "path": "visuals/assets/q590.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "73fb2579a8d707ab5a13d9122ae124005c65e6da6ed97abcb47c576de1062d2b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 146876,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "cdbfb4c750a4c816c2b04789530e9ede4d29bfd89a93f469e1e1fc113fd7380d",
+      "question_content_sha256_owner_snapshot": "cdbfb4c750a4c816c2b04789530e9ede4d29bfd89a93f469e1e1fc113fd7380d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Generic detached disc horn with connector and mounting tab; no emitted sound, compliance or model claimed.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine runde schwarze Fahrzeughupe liegt auf einer Werkbank."
+    },
+    {
+      "question_id": "Q595",
+      "path": "visuals/assets/q595.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "cc2f5b483b21a58e6a4f6b272bd48fd82d84658f13f96ec296686ec9aa9f33fe",
+      "source_package_asset_sha256": null,
+      "size_bytes": 142158,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "f95fc33f5f14ccb4e3b77ebcd176cd928e8186ea4a450c616b156f39a637e12b",
+      "question_content_sha256_owner_snapshot": "f95fc33f5f14ccb4e3b77ebcd176cd928e8186ea4a450c616b156f39a637e12b",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Parked windshield wipers on wet glass, no motion rate, control position, or legal compliance visible.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Scheibenwischer liegen unten an einer nassen Frontscheibe."
+    },
+    {
+      "question_id": "Q600",
+      "path": "visuals/assets/q600.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "37f4ab5663315753f2f878aad753eb55fa7a0e118facac978df15a5256b5f170",
+      "source_package_asset_sha256": null,
+      "size_bytes": 105252,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "019eea48b9a841f2452edf16b252d2b93e30cfaaeff51bb02de77dee0c1d16af",
+      "question_content_sha256_owner_snapshot": "019eea48b9a841f2452edf16b252d2b93e30cfaaeff51bb02de77dee0c1d16af",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Grilled audio housing under rear bumper. No switch, emitted sound, type approval, control placement or compliance demonstrated.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Unter dem Heckstossfänger ist ein rundes Gehäuse mit Schallöffnungen montiert."
     }
   ]
 }
