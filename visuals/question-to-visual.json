@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 35,
+  "batch": 36,
   "assets": [
     {
       "question_id": "Q93",
@@ -4569,6 +4569,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Hinter einem Lieferwagen steht ein Anhänger mit dunklen Rückleuchten; vor dem Lieferwagen fällt Licht auf die Fahrbahn."
+    },
+    {
+      "question_id": "Q117",
+      "path": "visuals/assets/q117.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "e85f206757bc647f8a3d3b0f882b8eb02a6fa2674eb934d32e3c62c0f4b49384",
+      "source_package_asset_sha256": null,
+      "size_bytes": 146058,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "c0a7f478a43788e51ff6db9d2423516a6a60c75ced5938ad9e70974cec7a7401",
+      "question_content_sha256_owner_snapshot": "c0a7f478a43788e51ff6db9d2423516a6a60c75ced5938ad9e70974cec7a7401",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: gauge chuck connected at plausible valve, no pressure indication, history or cause. Illustrates the connection after feedback only.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Reifendruckprüfer ist am Ventil eines Nutzfahrzeugrads angeschlossen."
+    },
+    {
+      "question_id": "Q146",
+      "path": "visuals/assets/q146.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "f85f335b4265eeca5d4d258d080569b0380e8df1d8b8fa333c7c88465f7a1d11",
+      "source_package_asset_sha256": null,
+      "size_bytes": 130424,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8e0374b824dfcce43b84467cfa8f9bdd03e78fe2db06774ddd1136dbbf789c6f",
+      "question_content_sha256_owner_snapshot": "8e0374b824dfcce43b84467cfa8f9bdd03e78fe2db06774ddd1136dbbf789c6f",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: both parked cars have bumper scuffs. No person, fault, motion, arrival of police, or direct evidence of protection.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei Autos mit beschädigten Stossstangen stehen dicht hintereinander auf einem Parkplatz."
+    },
+    {
+      "question_id": "Q166",
+      "path": "visuals/assets/q166.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "d63201a7940a59b6011dce58286888717c3688cf20a58be195c1bbaa1385de12",
+      "source_package_asset_sha256": null,
+      "size_bytes": 136076,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2f4b680fb4de3edc366b698b762d9fd003bd6d378aa6b4758b8ecf74f3b6a02a",
+      "question_content_sha256_owner_snapshot": "2f4b680fb4de3edc366b698b762d9fd003bd6d378aa6b4758b8ecf74f3b6a02a",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: distinct sidewall gash outside tread and closed generic case separate from wheel. No actual leak diagnostic, repair or product claim.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Lastwagenreifen mit einem Schnitt in der Flanke; daneben liegt ein geschlossener Koffer."
+    },
+    {
+      "question_id": "Q211",
+      "path": "visuals/assets/q211.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "ad9861c8c6251e3b11dd9413026a705cf3ed96539fb438cb8df69e3393ff089a",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141696,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "db657db6309cef23b06373dd86dd6da273c095a9e526349952c1651f3ead9d80",
+      "question_content_sha256_owner_snapshot": "db657db6309cef23b06373dd86dd6da273c095a9e526349952c1651f3ead9d80",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: flat tire on a stationary unraised minibus, several people waiting behind barrier. No wheel-changing procedure and no claim all seats are empty or about approval.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Kleinbus mit plattem Reifen; mehrere Personen warten hinter einer Absperrung."
+    },
+    {
+      "question_id": "Q218",
+      "path": "visuals/assets/q218.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "c4ad279e0364431bf26d408bae3cabd42ad157dd60a68e70bf3607a788d52cf0",
+      "source_package_asset_sha256": null,
+      "size_bytes": 122588,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "6715893388e4f2ce78fa14047c45359b7bec342190bf7b275e151eaa0e28a2f8",
+      "question_content_sha256_owner_snapshot": "6715893388e4f2ce78fa14047c45359b7bec342190bf7b275e151eaa0e28a2f8",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: horizontal spare tire in plausible dedicated bracket separate from the mounted vertical tires. No required pressure or load rating shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein waagerecht gelagertes Reserverad in einem Metallhalter unter dem Fahrzeugheck."
     }
   ]
 }
