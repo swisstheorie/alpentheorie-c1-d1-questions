@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 36,
+  "batch": 37,
   "assets": [
     {
       "question_id": "Q93",
@@ -4699,6 +4699,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Ein waagerecht gelagertes Reserverad in einem Metallhalter unter dem Fahrzeugheck."
+    },
+    {
+      "question_id": "Q208",
+      "path": "visuals/assets/q208.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "baec39ceaa5f6a9fcc72cd3596f616026c99f29fbc222e46ace0965c070e8e93",
+      "source_package_asset_sha256": null,
+      "size_bytes": 141126,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "2be9173ea20168fffd111ec320fc8fcf43fd5d41043e383948967ae220e305c3",
+      "question_content_sha256_owner_snapshot": "2be9173ea20168fffd111ec320fc8fcf43fd5d41043e383948967ae220e305c3",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Visible opening at the floor-sidewall seam of an empty animal transport bay; no fluid origin, external leakage or approval inferred.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "In der Ecke eines leeren Tiertransportabteils ist an der Fuge zwischen Boden und Seitenwand eine Öffnung sichtbar."
+    },
+    {
+      "question_id": "Q221",
+      "path": "visuals/assets/q221.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "ce3766a80cf2be1bf5adce2e0931aa1bebe52b1c91105223f4f0a89b55e6cf06",
+      "source_package_asset_sha256": "ce3766a80cf2be1bf5adce2e0931aa1bebe52b1c91105223f4f0a89b55e6cf06",
+      "size_bytes": 104708,
+      "width": 1200,
+      "height": 800,
+      "source_url": null,
+      "author": "AlpenTheorie (owner-supplied audit archive)",
+      "license": "Owner-provided AI-generated asset; reuse authorized in this project. Generator and separate license not documented.",
+      "license_url": null,
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "Original WebP reused byte-for-byte from the owner-supplied audit archive.",
+      "question_content_sha256_pinned": "d9449aef06fe490cfeec843fbada5483e033b5df3410b6406f1b01cdf40134fb",
+      "question_content_sha256_owner_snapshot": "d9449aef06fe490cfeec843fbada5483e033b5df3410b6406f1b01cdf40134fb",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Exact owner-package image: separately restrained bags obstruct the aisle immediately before a visibly marked exit. Illustrates the obstruction, not certified mounts or a remedy.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Zwei befestigte Reisetaschen versperren den Gang vor einer gekennzeichneten Ausstiegstür."
+    },
+    {
+      "question_id": "Q278",
+      "path": "visuals/assets/q278.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "36533421690994fa2eaae08eaa92408a64c776362d825da7bc2a0aadc65d13f9",
+      "source_package_asset_sha256": null,
+      "size_bytes": 93532,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "239afa942a034ba823489ab8ddb057319da7e82d9ff1ce2a4283662566b55399",
+      "question_content_sha256_owner_snapshot": "239afa942a034ba823489ab8ddb057319da7e82d9ff1ce2a4283662566b55399",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Closed air cleaner housing and intake hose illustrate the correct subsystem; not a service indicator, cause or finding.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein geschlossenes Luftfiltergehäuse mit angeschlossenem Ansaugschlauch ist am Fahrzeug sichtbar."
+    },
+    {
+      "question_id": "Q296",
+      "path": "visuals/assets/q296.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "bcfce929211bbc59d1e840a9feae8b286c8758f4e757fd087cebeed8020a4732",
+      "source_package_asset_sha256": null,
+      "size_bytes": 95142,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "a7c07afea8019a53aa86422d9d098037335c59f88789b4d931b876b6fda15f8d",
+      "question_content_sha256_owner_snapshot": "a7c07afea8019a53aa86422d9d098037335c59f88789b4d931b876b6fda15f8d",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Plain cover conceals the lug area of a steel wheel; no removal tool or specific manufacturer claim shown.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine schwarze Abdeckung verdeckt den mittleren Bereich einer Stahlfelge."
+    },
+    {
+      "question_id": "Q314",
+      "path": "visuals/assets/q314.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "0e60fae1e0ca57750af97d59b3f307a2b9ff07bf28c9cb577315df628f312581",
+      "source_package_asset_sha256": null,
+      "size_bytes": 147730,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "87f66519f3c7e11be5a04ccaf9b64b182f40ff2e55fa2d96285c6241abd86476",
+      "question_content_sha256_owner_snapshot": "87f66519f3c7e11be5a04ccaf9b64b182f40ff2e55fa2d96285c6241abd86476",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Generic box truck on a graded alpine road, with no indication of motion or braking state and no answer cue.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Ein Lastwagen mit weissem Kofferaufbau befindet sich auf einer geneigten Bergstrasse."
     }
   ]
 }
