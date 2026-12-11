@@ -4,7 +4,7 @@
   "source_package_sha256": "e618384709c4211fdbee5514b6a7fa49a720df2082f8e9637a6747f9895eb584",
   "show_attribution_in_separate_credits_not_test_prompt": true,
   "fingerprint_definition": "SHA256 UTF8 canonical JSON of question/options/correct/explanation with sorted keys, no ASCII escapes and compact separators",
-  "batch": 34,
+  "batch": 35,
   "assets": [
     {
       "question_id": "Q93",
@@ -4439,6 +4439,136 @@
         "device_qa": "NOT_RUN"
       },
       "alt_de_observation_only": "Zwei lose Schneeketten liegen neben einem Lastwagen am Strassenrand."
+    },
+    {
+      "question_id": "Q113",
+      "path": "visuals/assets/q113.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "ee532814484b586e111a13edaf45c95ef863ed02a39fe2304a245ebbdac9267b",
+      "source_package_asset_sha256": null,
+      "size_bytes": 119964,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "ce84279003848761fcc89fc514aafbbc8ff4855d20b230fe7e03332ecda616f9",
+      "question_content_sha256_owner_snapshot": "ce84279003848761fcc89fc514aafbbc8ff4855d20b230fe7e03332ecda616f9",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: a closed generic first-aid pouch with white safety cross staged on seat by open door; no expiry, seal, contents, approvals or secure transit implied.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine geschlossene grüne Erste-Hilfe-Tasche liegt auf einem Sitz im Kleinbus."
+    },
+    {
+      "question_id": "Q116",
+      "path": "visuals/assets/q116.webp",
+      "placement": "OPTIONAL_EXPLANATION_ONLY",
+      "sha256": "1c45b0ec6520e64467959f0ed0194b3c4580a828f2353f580c42c676049d24aa",
+      "source_package_asset_sha256": null,
+      "size_bytes": 23244,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "122ccffb34b3f4a01eee010dee6c57de9bf3138bad834424148afbe441d51830",
+      "question_content_sha256_owner_snapshot": "122ccffb34b3f4a01eee010dee6c57de9bf3138bad834424148afbe441d51830",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: recognizable red charging indicator with polarity signs. Does not establish identified OEM, diagnosis, engine state or a particular response.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Eine rote Batteriewarnleuchte mit Plus- und Minuszeichen."
+    },
+    {
+      "question_id": "Q139",
+      "path": "visuals/assets/q139.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "5957f7a5b7c8496beef9098a7cdf24eaeaeea2282581d14754a37ba8c46b60bc",
+      "source_package_asset_sha256": null,
+      "size_bytes": 143838,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "46795710d4b8952d9d4150bd11c08ea6fb3c1449341a9afe3932fac6d1e9b506",
+      "question_content_sha256_owner_snapshot": "46795710d4b8952d9d4150bd11c08ea6fb3c1449341a9afe3932fac6d1e9b506",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: impact-buckled sill and visible orange-insulated conduit, no bare lead, intervention or evidence of actual live voltage.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Unter dem beschädigten Seitenschweller eines Lieferwagens ist eine orangefarbene Leitung sichtbar."
+    },
+    {
+      "question_id": "Q156",
+      "path": "visuals/assets/q156.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "47599c55288df8712baef5169edec3d6ee399f3a5061e42f073c9a1068f58afd",
+      "source_package_asset_sha256": null,
+      "size_bytes": 138820,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "8ab9eaffbf7ed4822753d559094c1d232d4ed54b1257f0664a532eedef37969e",
+      "question_content_sha256_owner_snapshot": "8ab9eaffbf7ed4822753d559094c1d232d4ed54b1257f0664a532eedef37969e",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: droplets directly on distinct brake rotor behind coherent wheel spokes and caliper, no operation or remedial drying method demonstrated.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Wassertropfen auf der Bremsscheibe, sichtbar durch die Speichen eines Rads."
+    },
+    {
+      "question_id": "Q96",
+      "path": "visuals/assets/q096.webp",
+      "placement": "OPTIONAL_QUESTION_CONTEXT",
+      "sha256": "dd5aab4d8a908ada77df6bbf85f9def8d4b15f11875a7a0a5b42732d5c7b511e",
+      "source_package_asset_sha256": null,
+      "size_bytes": 69138,
+      "width": 1200,
+      "height": 800,
+      "source_url": "https://openai.com/policies/eu-terms-of-use/",
+      "author": "AlpenTheorie using OpenAI ImageGen",
+      "license": "AI-generated; output ownership governed by applicable OpenAI terms; no separate copyright or Creative Commons grant asserted",
+      "license_url": "https://openai.com/policies/eu-terms-of-use/",
+      "media_origin": "AI_GENERATED_PHOTOREALISTIC_NOT_REAL_PHOTO",
+      "modification_notice": "AI-generated training scene, encoded to WebP; not a real photograph.",
+      "question_content_sha256_pinned": "af1bd257c8f28dc4f6a9aaa772d6deb7b74ee833bcdc13a80ee72f27f6bf1206",
+      "question_content_sha256_owner_snapshot": "af1bd257c8f28dc4f6a9aaa772d6deb7b74ee833bcdc13a80ee72f27f6bf1206",
+      "qa": {
+        "status": "PASS",
+        "type": "INDEPENDENT_STATIC_ASSET_REVIEW",
+        "review_date": "2026-12-11",
+        "evidence": "Independent pixel check: hitched trailer with unlit taillights and white light cast forward. Exact beam setting, van rear-lamp condition, cause and motion not established.",
+        "device_qa": "NOT_RUN"
+      },
+      "alt_de_observation_only": "Hinter einem Lieferwagen steht ein Anhänger mit dunklen Rückleuchten; vor dem Lieferwagen fällt Licht auf die Fahrbahn."
     }
   ]
 }
